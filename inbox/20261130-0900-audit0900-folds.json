@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "event": "reply",
+      "venue": {
+        "id": "dartford-mayor-charity-tea",
+        "email": "burrellea47@gmail.com"
+      },
+      "badge": "locked",
+      "replyLane": "email",
+      "note": "audit0900 30 Nov: Them Eija 18:41 GMT Sun 29 Nov 1a2289d25d6f465d (thread 1a1d012d70b4720e): thanks for Fri 27 Nov; passes on a lead — Stone Parish Christmas lunch Fri 11 Dec 2026 12:30–2pm for local pensioners, office 01322 384 400 (Michelle/Jennie). Not a money change; lock unchanged. NOTE Fri 11 Dec: Scaynes Hill £300 cash already confirmed (clash) — Bookings/Jake to decide. No Us reply sent.",
+      "messages": [
+        {
+          "side": "them",
+          "at": "2026-11-29T18:41:44Z",
+          "from": "burrellea47@gmail.com",
+          "subject": "Re: Dartfordgr Mayor's Afternoon Tea Event",
+          "msgId": "1a2289d25d6f465d",
+          "body": "Hi Jake,\r\nThank you again for coming to entertain us at the Mayor's Charity Event in\r\nDartford.\r\nThere is a Christmas lunch coming up on the 11.12. 2026 from 12:30 - 2 pm\r\nat the Stone Parish, for their local pensioners, and they would be very\r\ninterested in booking you for this occasion , if you are free at that time.\r\nThe Parish office number is\r\n01322 384 400, if you would like to contact them , ask for Michelle or\r\nJennie.\r\nBest regards Eija"
+        }
+      ]
+    },
+    {
+      "event": "reply",
+      "venue": {
+        "id": "churchill-house",
+        "email": "romfordconservativeclub@hotmail.com"
+      },
+      "badge": "replied-interested",
+      "replyLane": "email",
+      "note": "audit0900 30 Nov: Them Rhianna 12:37 GMT Sun 29 Nov 1a2274f785f3d47b (thread 1a218202f097c9bb): asks if the Sunday sets can start earlier (they normally book singers earlier on Sundays). Not locked, no money. No Us reply yet — needs Jake/Bookings.",
+      "messages": [
+        {
+          "side": "them",
+          "at": "2026-11-29T12:37:26Z",
+          "from": "romfordconservativeclub@hotmail.com",
+          "subject": "Re: Enquiry -",
+          "msgId": "1a2274f785f3d47b",
+          "body": "Good afternoon,\r\n\r\nI hope this email finds you well?\r\n\r\nThank you so much for sending me the below.\r\n\r\nIn regards to the Sundays, is this the earliest you can do a set? We normally book our singers more earlier on a Sunday as we do get quite busy in the day.\r\n\r\nI look forward to hearing from you soon.\r\n\r\nMany thanks\r\nRhianna\r\n\r\nSent from Outlook<http://aka.ms/weboutlook>"
+        }
+      ]
+    },
+    {
+      "event": "new_lead",
+      "venue": {
+        "id": "enq-20261128-petra-colchester-care-home",
+        "name": "Colchester care home (Petra)",
+        "town": "Colchester",
+        "email": "singerpet@icloud.com",
+        "contactName": "Petra"
+      },
+      "badge": "replied-interested",
+      "replyLane": "email",
+      "note": "audit0900 30 Nov: website form enquiry (FormSubmit 1a2241b069b6542a, Sat 28 Nov 21:41 GMT): 14 Jan 2027 2pm, 1hr set at a Colchester care home, wants a price. No phone, no reply sent, not locked.",
+      "messages": [
+        {
+          "side": "them",
+          "at": "2026-11-28T21:41:20Z",
+          "from": "singerpet@icloud.com",
+          "subject": "Gig enquiry, Jake Essex",
+          "msgId": "1a2241b069b6542a",
+          "body": "Hi Jake,\n\nI would like to enquire about 14 January 2027 2pm at Colchester.\n\nName: Petra\nEmail / phone: singerpet@icloud.com\nShow: Not sure\n\nThis is a price for a hour set at a Colchester care home"
+        }
+      ]
+    }
+  ]
+}
