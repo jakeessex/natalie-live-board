@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "event": "new_lead",
+      "venue": {
+        "id": "enq-20261130-stone-town-council-seniors-christmas-lunch",
+        "name": "Stone Town Council (Seniors of Stone Christmas Lunch)",
+        "town": "Stone",
+        "email": "michelle.carroll@stone-tc.gov.uk",
+        "phone": "01322384400",
+        "contactName": "Michelle Carroll"
+      },
+      "badge": "replied-interested",
+      "replyLane": "email",
+      "note": "audit1600 30 Nov: Them Michelle Carroll 12:32 GMT 1a22c71bc326d846 (Seniors of Stone, via Stone Town Council): invites Jake to annual Christmas Lunch Fri 11 Dec 2026 12:00-2:00pm, Claire Tiltman Centre, Stone; asks availability and costs. Follows Eija's passed lead. Not locked, no fee, no Us reply sent. CLASH: Scaynes Hill £300 cash already confirmed Fri 11 Dec evening - Bookings/Jake to decide (lunch 12-2 may be doable).",
+      "messages": [
+        {
+          "side": "them",
+          "at": "2026-11-30T12:32:57Z",
+          "from": "michelle.carroll@stone-tc.gov.uk",
+          "subject": "Christmas Lunch 11th December",
+          "msgId": "1a22c71bc326d846",
+          "body": "Good morning Jake,\r\n\r\nI hope you are well.\r\nThank you for your performance at the Mayor's Afternoon Tea on Friday. Everyone thoroughly enjoyed your singing and music, and we've received some lovely feedback from those who attended.\r\nI am writing on behalf of Seniors of Stone to ask whether you would be interested in providing entertainment at our annual Christmas Lunch.\r\nThe event will take place on Friday 11 December, from 12:00pm to 2:00pm, at the Claire Tiltman Centre, Stone. The lunch brings together members of our local senior community for an afternoon of festive food, friendship and celebration.\r\nFollowing the success of your performance on Friday, we thought you would be a wonderful addition to the event and would help create a warm, festive atmosphere for our guests.\r\nIf this is something you may be interested in, we would be grateful if you could let us know your availability and any associated costs. We would also be happy to discuss timings and the format of your performance to fit around the lunch service.\r\nThank you for considering our invitation. We hope you may be able to join us and help make the event a special occasion for our guests.\r\nKind regards,\r\nMichelle\r\n[https://stone-tc.gov.uk/wp-content/uploads/2026/05/Stone_TC-RGB-Logo-Full_Col.svg]\r\nMichelle Carroll\r\nReception Administrator / Venue Bookings\r\nStone Town Council\r\nT: 01322 384400<tel:01322384400>\r\nE: michelle.carroll@stone-tc.gov.uk<mailto:michelle.carroll@stone-tc.gov.uk>\r\nW: stone-tc.gov.uk<https://stone-tc.gov.uk>\r\n\r\nStone Pavilion, Hayes Road, Stone, Kent DA9 9DS\r\nstone-signature\r\n"
+        }
+      ]
+    }
+  ]
+}
