@@ -6679,7 +6679,7 @@
     "id": "churchill-house",
     "name": "Churchill House",
     "town": "Romford",
-    "badge": "replied-interested",
+    "badge": "quoted",
     "phone": "+441708740817",
     "needPhone": false,
     "email": "romfordconservativeclub@hotmail.com",
@@ -6731,9 +6731,9 @@
     "tab": "call",
     "prospect": false,
     "contactName": "Rhianna",
-    "lastContact": "2026-11-26",
-    "lastContactSrc": "us 1a218d2b07bfd340",
-    "statusNote": "replied-interested · Them Rhianna 12:37 GMT Sun 29 Nov 1a2274f785f3d47b thread 1a218202f097c9bb · asks if the Sunday sets can start earlier (they normally book singers earlier on Sundays) · no Us reply yet · NOT locked · no money · Gmail-verified · folded Nat Board 09:0x 30 Nov · prior: quoted · Us quote SENT_OK 17:06 GMT Thu 26 Nov 1a218d2b07bfd340 thread 1a218202f097c9bb to romfordconservativeclub@hotmail.com · Dec 2026 at £350 cash 2x1hr: Fri 4 Dec, Sun 13 Dec (from 8pm), Sun 20 Dec (from 8pm), Sun 27 Dec · 2027 at £300 cash 2x1hr or £350 for three sets, same price Fri/Sat/Sun: Sat 12 Jun, Sat 2 Oct, Sat 27 Nov 2027 (from 8pm), plus Fridays and Sundays · own PA, no deposit · awaiting Rhianna · NOT locked · no money · Bookings notes the three 2027 Saturdays were also offered on the 5 Nov FU-20 (first yes wins) · Gmail-verified · door file 1710 26 Nov · folded Nat Board 17:5x 26 Nov · prior: replied-interested · Them Rhianna 13:51 GMT Thu 26 Nov 1a218202f097c9bb thread 1a218202f097c9bb from romfordconservativeclub@hotmail.com (Churchill House is this club: email + 01708 phone agree) · asks quote for Fri/Sat/Sun nights and any December dates · 2026 is closed so December cannot be offered · no Us reply yet · NOT locked · no money · Gmail-verified · msgIds backfilled Nat Board 15:5x 26 Nov after 16:00 audit fold omitted them"
+    "lastContact": "2026-11-29",
+    "lastContactSrc": "them 1a2274f785f3d47b",
+    "statusNote": "quoted · Them Rhianna 12:37 GMT Sun 29 Nov 1a2274f785f3d47b thread 1a218202f097c9bb · asks if the Sunday sets can start earlier (they normally book singers earlier on Sundays) · no Us reply yet · NOT locked · no money · Gmail-verified · folded Nat Board 09:0x 30 Nov · prior: quoted · Us quote SENT_OK 17:06 GMT Thu 26 Nov 1a218d2b07bfd340 thread 1a218202f097c9bb to romfordconservativeclub@hotmail.com · Dec 2026 at £350 cash 2x1hr: Fri 4 Dec, Sun 13 Dec (from 8pm), Sun 20 Dec (from 8pm), Sun 27 Dec · 2027 at £300 cash 2x1hr or £350 for three sets, same price Fri/Sat/Sun: Sat 12 Jun, Sat 2 Oct, Sat 27 Nov 2027 (from 8pm), plus Fridays and Sundays · own PA, no deposit · awaiting Rhianna · NOT locked · no money · Bookings notes the three 2027 Saturdays were also offered on the 5 Nov FU-20 (first yes wins) · Gmail-verified · door file 1710 26 Nov · folded Nat Board 17:5x 26 Nov · prior: replied-interested · Them Rhianna 13:51 GMT Thu 26 Nov 1a218202f097c9bb thread 1a218202f097c9bb from romfordconservativeclub@hotmail.com (Churchill House is this club: email + 01708 phone agree) · asks quote for Fri/Sat/Sun nights and any December dates · 2026 is closed so December cannot be offered · no Us reply yet · NOT locked · no money · Gmail-verified · msgIds backfilled Nat Board 15:5x 26 Nov after 16:00 audit fold omitted them"
   },
   {
     "id": "churchills-bar",
@@ -18515,11 +18515,11 @@
     "id": "bretons-social-club",
     "name": "Bretons Social Club",
     "town": "Rainham (Havering)",
-    "badge": "awaiting",
+    "badge": "quoted",
     "phone": null,
     "needPhone": true,
     "email": "info@bretons.org.uk",
-    "replied": "yes — Nigel Blythe 5 Nov 12:33 GMT; Us day-7 chase 13 Nov 11:50 GMT",
+    "replied": "yes — Nigel Blythe 5 Nov 12:33 GMT; Us day-7 chase 13 Nov 11:50 GMT; Them 30 Nov 10:36 GMT (wife handles bookings; no date chosen)",
     "firstPitch": "10 Sep 2026",
     "addedAt": "2026-09-10T19:26:00.000000Z",
     "followUps": "0 · last —",
@@ -18531,7 +18531,9 @@
         "at": "2026-09-10T17:58:07Z",
         "from": "jakeessexenquiries@gmail.com",
         "subject": "Jake Essex for Bretons Social Club?",
-        "body": "Hi,\n\nI'm Natalie. I look after bookings for Jake Essex.\n\nBretons Social Club would be a great fit for Jake. He'd love to come and\nperform for you.\n\nHe's performed in over 500 venues over the past 10 years and built a good\nreputation for singing the classics without the corny impersonation. He's\nbranching out to new venues now.\n\nJake is a professional solo vocalist from Essex. 50s, 60s and into the 70s:\nDarin, Dion, Holly, Orbison, Sinatra, Elvis & more. He is the act: no\ntribute, no jumpsuit, no corny impersonations. Own PA, fully\nself-contained, no deposit.\n\nHave a look: www.jakeessex.co.uk\n\nFriday nights, Saturdays, Sundays and functions this year and into 2027: if\na date works, reply here and I'll lock it.\n\nNatalie"
+        "body": "Hi,\n\nI'm Natalie. I look after bookings for Jake Essex.\n\nBretons Social Club would be a great fit for Jake. He'd love to come and\nperform for you.\n\nHe's performed in over 500 venues over the past 10 years and built a good\nreputation for singing the classics without the corny impersonation. He's\nbranching out to new venues now.\n\nJake is a professional solo vocalist from Essex. 50s, 60s and into the 70s:\nDarin, Dion, Holly, Orbison, Sinatra, Elvis & more. He is the act: no\ntribute, no jumpsuit, no corny impersonations. Own PA, fully\nself-contained, no deposit.\n\nHave a look: www.jakeessex.co.uk\n\nFriday nights, Saturdays, Sundays and functions this year and into 2027: if\na date works, reply here and I'll lock it.\n\nNatalie",
+        "msgId": "1a08c78443e7baed",
+        "threadId": "1a08c77996e86512"
       },
       {
         "side": "us",
@@ -18572,13 +18574,23 @@
         "body": "Hi Nigel,\n\nJust checking in on Saturday 20th February or Saturday 20th March 2027 for Jake at Bretons, from 8pm. It is still £250 cash for two one hour sets, with his own PA and no deposit.\n\nAnother club has asked about the same two Saturdays, so whichever comes back first gets the date. If one suits, just reply here and I will put Bretons in the diary straight away.\n\nNatalie\nBookings for Jake Essex",
         "msgId": "1a1d4beb74d36006",
         "threadId": "1a08c77996e86512"
+      },
+      {
+        "side": "them",
+        "label": "Them",
+        "at": "2026-11-30T10:36:36Z",
+        "from": "nigel.blythe1@outlook.com",
+        "subject": "Re: Jake Essex for Bretons Social Club?",
+        "body": "Sorry for the delay Natalie.\r\nMy wife handles the bookings & is bit lax sometimes  🙁\r\n\r\nMany thanks & best regards,\r\n\r\nNigel\r\n\r\nNigel E.Blythe\r\nHon. Treasurer / Trustee\r\nBretons Community Association\r\nRegd. Charity No. 1067432",
+        "msgId": "1a22c0732dd00d79",
+        "threadId": "1a08c77996e86512"
       }
     ],
     "hasThread": true,
     "tab": "call",
-    "lastContact": "2026-11-13",
-    "lastContactSrc": "us 1a1d4beb74d36006",
-    "statusNote": "Us day-7 chase SENT_OK 11:50 GMT Fri 13 Nov 1a1d4beb74d36006 thread 1a08c77996e86512 to nigel.blythe1@outlook.com · checking in on Sat 20 Feb or Sat 20 Mar 2027 from 8pm, still £250 cash 2x1hr, own PA, no deposit · Bookings notes a race with Dunton Park (Mick Hilton) on the same two Saturdays — first yes wins · awaiting Nigel · club inbox info@bretons.org.uk kept · NOT locked · Gmail-verified · door file 1153 13 Nov · folded Nat Board 11:5x 13 Nov · prior: wed-14-oct FU waveB SENT_OK 1a13a13fe72ef313 ~12:02 London thread 1a08c77996e86512 · awaiting · Gmail-verified · folded lag-watch 12:44",
+    "lastContact": "2026-11-30",
+    "lastContactSrc": "them 1a22c0732dd00d79",
+    "statusNote": "quoted · Them Nigel Blythe 10:36 GMT Mon 30 Nov 1a22c0732dd00d79 thread 1a08c77996e86512 from nigel.blythe1@outlook.com · sorry for the delay; his wife handles the bookings and is a bit lax sometimes · no date chosen · still waiting on him to pick Sat 20 Feb or Sat 20 Mar 2027 at £250 cash 2x1hr from 8pm, own PA, no deposit · Dunton Park race on those two Saturdays still stands (first yes wins) · no Us reply has gone out · club inbox info@bretons.org.uk kept · NOT locked · no money · badge was awaiting (stale after 5 Nov quote + 13 Nov chase); set to quoted (existing board vocab; did not invent quoted-sitting / chased; did not bump to replied-interested) · Sep 10 Us cold backfilled msgId 1a08c78443e7baed thread 1a08c77996e86512 · Gmail-verified · door file 1055 30 Nov · folded Nat Board 10:5x 30 Nov · prior: Us day-7 chase SENT_OK 11:50 GMT Fri 13 Nov 1a1d4beb74d36006 thread 1a08c77996e86512 to nigel.blythe1@outlook.com · checking in on Sat 20 Feb or Sat 20 Mar 2027 from 8pm, still £250 cash 2x1hr, own PA, no deposit · Bookings notes a race with Dunton Park (Mick Hilton) on the same two Saturdays — first yes wins · awaiting Nigel · club inbox info@bretons.org.uk kept · NOT locked · Gmail-verified · door file 1153 13 Nov · folded Nat Board 11:5x 13 Nov · prior: wed-14-oct FU waveB SENT_OK 1a13a13fe72ef313 ~12:02 London thread 1a08c77996e86512 · awaiting · Gmail-verified · folded lag-watch 12:44",
     "contactName": "Nigel Blythe",
     "prospect": false
   },
