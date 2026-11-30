@@ -1,5 +1,35 @@
 [
   {
+    "id": "enq-20261128-petra-colchester-care-home",
+    "name": "Colchester care home (Petra)",
+    "town": "Colchester",
+    "postcode": "",
+    "website": "",
+    "contactName": "Petra",
+    "badge": "replied-interested",
+    "phone": null,
+    "needPhone": true,
+    "email": "singerpet@icloud.com",
+    "replied": "yes",
+    "firstPitch": "",
+    "addedAt": "2026-11-30T08:50:32.318Z",
+    "followUps": "",
+    "subject": "Gig enquiry, Jake Essex",
+    "messages": [
+      {
+        "side": "them",
+        "label": "Their reply",
+        "at": "2026-11-28T21:41:20Z",
+        "from": "singerpet@icloud.com",
+        "subject": "Gig enquiry, Jake Essex",
+        "body": "Hi Jake,\n\nI would like to enquire about 14 January 2027 2pm at Colchester.\n\nName: Petra\nEmail / phone: singerpet@icloud.com\nShow: Not sure\n\nThis is a price for a hour set at a Colchester care home",
+        "msgId": "1a2241b069b6542a"
+      }
+    ],
+    "hasThread": true,
+    "statusNote": "replied-interested · website form (FormSubmit 1a2241b069b6542a, Sat 28 Nov 21:41 GMT) from Petra singerpet@icloud.com: asks price for 1hr set at a Colchester care home, Thu 14 Jan 2027 2pm · no phone · no reply sent · NOT locked · no money · Gmail-verified · folded Nat Board 09:0x 30 Nov"
+  },
+  {
     "id": "enq-20261126-station-hotel-hither-green",
     "name": "Station Hotel",
     "town": "Hither Green",
@@ -3558,8 +3588,8 @@
     "badge": "locked",
     "phone": null,
     "needPhone": true,
-    "email": "Eija Burrell <burrellea47@gmail.com>",
-    "replied": "yes — Eija Burrell; Gary Daley (Josh’s father) form 24 Nov 07:43 GMT asked about Johnny B. Goode backing / practice",
+    "email": "burrellea47@gmail.com",
+    "replied": "yes",
     "firstPitch": "7 Sep 2026",
     "addedAt": "7 Sep 2026",
     "followUps": "0 · last —",
@@ -3687,6 +3717,15 @@
         "body": "Thanks so much Jake.\n\nReally appreciate you doing this!\n\nIt’ll be really cool. He’s performed a bunch of times at school and with his guitar school but this will be a new experience for him, and he’s very excited.\n\nLooking forward to it and to meeting you.\n\nBest regards\n\nGary",
         "msgId": "1a213235fd66ebc7",
         "threadId": "1a20dbf0cdc0f248"
+      },
+      {
+        "side": "them",
+        "label": "Their reply",
+        "at": "2026-11-29T18:41:44Z",
+        "from": "burrellea47@gmail.com",
+        "subject": "Re: Dartfordgr Mayor's Afternoon Tea Event",
+        "body": "Hi Jake,\r\nThank you again for coming to entertain us at the Mayor's Charity Event in\r\nDartford.\r\nThere is a Christmas lunch coming up on the 11.12. 2026 from 12:30 - 2 pm\r\nat the Stone Parish, for their local pensioners, and they would be very\r\ninterested in booking you for this occasion , if you are free at that time.\r\nThe Parish office number is\r\n01322 384 400, if you would like to contact them , ask for Michelle or\r\nJennie.\r\nBest regards Eija",
+        "msgId": "1a2289d25d6f465d"
       }
     ],
     "hasThread": true,
@@ -3696,8 +3735,9 @@
     "lockedDate": "2026-11-27",
     "lastContact": "2026-11-25T14:36:51Z",
     "lastContactSrc": "them 1a213235fd66ebc7",
-    "statusNote": "Us Jake 10:58 GMT Wed 25 Nov 1a2125bc8b42f0be to Gary: replied — removed vocals from the YouTube play-along, will play it through the PA; Josh just brings guitar/amp/cables; attached the backing; aim ~3:45. Not a money change · Gmail-verified · folded Nat Board 11:4x 25 Nov · prior: LOCKED Fri 27 Nov 2026 £100 · Them Gary Daley (Josh’s father) 07:43 GMT Tue 24 Nov 1a20c8252eff13fe thread 1a20c8252eff13fe via FormSubmit on jakeessex.co.uk (Gmail Spam; reply-to Garywdaley@hotmail.com) · website enquiry: “27 November 2026 3:30pm at Dartford” · Josh, 13, electric guitar, wants to play Johnny B. Goode as backing; asks if Jake can practice or advise; Trinity-grade arrangement; YouTube https://youtu.be/nOTc8KVDk6k · no phone or parking in the form · no reply sent, needs Jake · this is NOT Eija confirming the start time (still outstanding) · Bookings door file said start 14:30, but Gary’s form says 3:30pm — 14:30 not recorded as confirmed · lock/money unchanged · Gmail-verified · door file 0850 24 Nov · folded Nat Board 09:0x 24 Nov · prior: LOCKED Fri 27 Nov 2026 £100 · Us Jake 16:30 GMT 12 Nov 1a1d098cae17412e thread 1a1d012d70b4720e · Jake confirmed all good, arriving 13:30, must leave by 17:30 for the evening Theydon Bois show, will sing Johnny B. Goode with Joshua, and is waiting on Eija for the start time · Gmail-verified · folded Nat Board 16:3x 12 Nov · prior: LOCKED Fri 27 Nov 2026 £100 · Them Eija Burrell 14:04 GMT 12 Nov 1a1d012d70b4720e thread 1a1d012d70b4720e · check-in: is all still ok? Student Joshua may arrive ~4pm to play Johnny B. Goode on guitar; asks if Jake will sing along (optional, on the day) · awaiting Jake · no reply sent · Gmail-verified · door file 1558 12 Nov · folded Nat Board 16:0x 12 Nov · Us 14:54 GMT Tue 24 Nov 1a20e0d3434272f0 to Gary: Johnny B. Goode practice pack for Josh (4 files). Not a money change. · Wed 25 Nov 08:35 GMT Them Gary 1a211d8c132712b8: Josh too short a time to learn the version; plays to a YouTube backing (youtu.be/nOTc8KVDk6k) and asks if OK to play it out loud; brings guitar/amp/cables; arriving ~15:45 straight from school (Eija aware, we may be underway). No Us reply yet — Jake to answer. · Them 25 Nov 14:36Z Gary thanks, excited, no reply needed (1a213235fd66ebc7). Still LOCKED Fri 27 Nov; start TBC from Eija.",
-    "lockedNote": "OWN LOCK Fri 27 Nov 2026 · £100 cash charity · Claire Tiltman Centre, Gantry Place, Cotton Lane, Stone, Greenhithe DA9 9FA · Jake arrives ~13:30 · singing start still waiting on Eija · Gary Daley form 24 Nov 07:43 GMT mentioned 3:30pm — not Eija’s start confirmation · not Choice"
+    "statusNote": "Them Eija Burrell 18:41 GMT Sun 29 Nov 1a2289d25d6f465d thread 1a1d012d70b4720e · thanks for Fri 27 Nov; passes a lead: Stone Parish Christmas lunch Fri 11 Dec 2026 12:30–2pm for local pensioners, Parish office 01322 384 400 (Michelle/Jennie) · NOT a money change; lock unchanged Fri 27 Nov £100 · Fri 11 Dec clashes with confirmed Scaynes Hill £300 — Jake/Bookings to decide · no Us reply sent · Gmail-verified · folded Nat Board 09:0x 30 Nov · prior: Us Jake 10:58 GMT Wed 25 Nov 1a2125bc8b42f0be to Gary: replied — removed vocals from the YouTube play-along, will play it through the PA; Josh just brings guitar/amp/cables; attached the backing; aim ~3:45. Not a money change · Gmail-verified · folded Nat Board 11:4x 25 Nov · prior: LOCKED Fri 27 Nov 2026 £100 · Them Gary Daley (Josh’s father) 07:43 GMT Tue 24 Nov 1a20c8252eff13fe thread 1a20c8252eff13fe via FormSubmit on jakeessex.co.uk (Gmail Spam; reply-to Garywdaley@hotmail.com) · website enquiry: “27 November 2026 3:30pm at Dartford” · Josh, 13, electric guitar, wants to play Johnny B. Goode as backing; asks if Jake can practice or advise; Trinity-grade arrangement; YouTube https://youtu.be/nOTc8KVDk6k · no phone or parking in the form · no reply sent, needs Jake · this is NOT Eija confirming the start time (still outstanding) · Bookings door file said start 14:30, but Gary’s form says 3:30pm — 14:30 not recorded as confirmed · lock/money unchanged · Gmail-verified · door file 0850 24 Nov · folded Nat Board 09:0x 24 Nov · prior: LOCKED Fri 27 Nov 2026 £100 · Us Jake 16:30 GMT 12 Nov 1a1d098cae17412e thread 1a1d012d70b4720e · Jake confirmed all good, arriving 13:30, must leave by 17:30 for the evening Theydon Bois show, will sing Johnny B. Goode with Joshua, and is waiting on Eija for the start time · Gmail-verified · folded Nat Board 16:3x 12 Nov · prior: LOCKED Fri 27 Nov 2026 £100 · Them Eija Burrell 14:04 GMT 12 Nov 1a1d012d70b4720e thread 1a1d012d70b4720e · check-in: is all still ok? Student Joshua may arrive ~4pm to play Johnny B. Goode on guitar; asks if Jake will sing along (optional, on the day) · awaiting Jake · no reply sent · Gmail-verified · door file 1558 12 Nov · folded Nat Board 16:0x 12 Nov · Us 14:54 GMT Tue 24 Nov 1a20e0d3434272f0 to Gary: Johnny B. Goode practice pack for Josh (4 files). Not a money change. · Wed 25 Nov 08:35 GMT Them Gary 1a211d8c132712b8: Josh too short a time to learn the version; plays to a YouTube backing (youtu.be/nOTc8KVDk6k) and asks if OK to play it out loud; brings guitar/amp/cables; arriving ~15:45 straight from school (Eija aware, we may be underway). No Us reply yet — Jake to answer. · Them 25 Nov 14:36Z Gary thanks, excited, no reply needed (1a213235fd66ebc7). Still LOCKED Fri 27 Nov; start TBC from Eija.",
+    "lockedNote": "OWN LOCK Fri 27 Nov 2026 · £100 cash charity · Claire Tiltman Centre, Gantry Place, Cotton Lane, Stone, Greenhithe DA9 9FA · Jake arrives ~13:30 · singing start still waiting on Eija · Gary Daley form 24 Nov 07:43 GMT mentioned 3:30pm — not Eija’s start confirmation · not Choice",
+    "prospect": false
   },
   {
     "id": "hadleigh-cons",
@@ -6639,11 +6679,11 @@
     "id": "churchill-house",
     "name": "Churchill House",
     "town": "Romford",
-    "badge": "quoted",
+    "badge": "replied-interested",
     "phone": "+441708740817",
     "needPhone": false,
     "email": "romfordconservativeclub@hotmail.com",
-    "replied": "yes — Rhianna 26 Nov 13:51 GMT; Us quote 17:06 GMT",
+    "replied": "yes",
     "firstPitch": "27 Aug 2026",
     "addedAt": "1 Aug 2026",
     "followUps": "1 · last 7 Sep 2026",
@@ -6676,6 +6716,15 @@
         "body": "Hi Rhianna,\n\nThanks for getting in touch, lovely to hear from you.\n\nDecember is very busy, but he can still do these at £350 cash for two\none hour sets:\nFriday 4th December\nSunday 13th December (from 8pm)\nSunday 20th December (from 8pm)\nSunday 27th December\n\nFor 2027 his fee is £300 cash for two one hour sets, or £350 for three\nsets, the same price Friday, Saturday or Sunday. He has Saturday 12th\nJune, Saturday 2nd October and Saturday 27th November (from 8pm), plus\nplenty of Fridays and Sundays if you'd like me to send some over.\n\nHe brings his own PA and there's no deposit.\n\nIf any of these work, just reply here and I'll get it in the diary.\n\nNatalie\nBookings for Jake Essex\nwww.jakeessex.co.uk",
         "msgId": "1a218d2b07bfd340",
         "threadId": "1a218202f097c9bb"
+      },
+      {
+        "side": "them",
+        "label": "Their reply",
+        "at": "2026-11-29T12:37:26Z",
+        "from": "romfordconservativeclub@hotmail.com",
+        "subject": "Re: Enquiry -",
+        "body": "Good afternoon,\r\n\r\nI hope this email finds you well?\r\n\r\nThank you so much for sending me the below.\r\n\r\nIn regards to the Sundays, is this the earliest you can do a set? We normally book our singers more earlier on a Sunday as we do get quite busy in the day.\r\n\r\nI look forward to hearing from you soon.\r\n\r\nMany thanks\r\nRhianna\r\n\r\nSent from Outlook<http://aka.ms/weboutlook>",
+        "msgId": "1a2274f785f3d47b"
       }
     ],
     "hasThread": true,
@@ -6684,7 +6733,7 @@
     "contactName": "Rhianna",
     "lastContact": "2026-11-26",
     "lastContactSrc": "us 1a218d2b07bfd340",
-    "statusNote": "quoted · Us quote SENT_OK 17:06 GMT Thu 26 Nov 1a218d2b07bfd340 thread 1a218202f097c9bb to romfordconservativeclub@hotmail.com · Dec 2026 at £350 cash 2x1hr: Fri 4 Dec, Sun 13 Dec (from 8pm), Sun 20 Dec (from 8pm), Sun 27 Dec · 2027 at £300 cash 2x1hr or £350 for three sets, same price Fri/Sat/Sun: Sat 12 Jun, Sat 2 Oct, Sat 27 Nov 2027 (from 8pm), plus Fridays and Sundays · own PA, no deposit · awaiting Rhianna · NOT locked · no money · Bookings notes the three 2027 Saturdays were also offered on the 5 Nov FU-20 (first yes wins) · Gmail-verified · door file 1710 26 Nov · folded Nat Board 17:5x 26 Nov · prior: replied-interested · Them Rhianna 13:51 GMT Thu 26 Nov 1a218202f097c9bb thread 1a218202f097c9bb from romfordconservativeclub@hotmail.com (Churchill House is this club: email + 01708 phone agree) · asks quote for Fri/Sat/Sun nights and any December dates · 2026 is closed so December cannot be offered · no Us reply yet · NOT locked · no money · Gmail-verified · msgIds backfilled Nat Board 15:5x 26 Nov after 16:00 audit fold omitted them"
+    "statusNote": "replied-interested · Them Rhianna 12:37 GMT Sun 29 Nov 1a2274f785f3d47b thread 1a218202f097c9bb · asks if the Sunday sets can start earlier (they normally book singers earlier on Sundays) · no Us reply yet · NOT locked · no money · Gmail-verified · folded Nat Board 09:0x 30 Nov · prior: quoted · Us quote SENT_OK 17:06 GMT Thu 26 Nov 1a218d2b07bfd340 thread 1a218202f097c9bb to romfordconservativeclub@hotmail.com · Dec 2026 at £350 cash 2x1hr: Fri 4 Dec, Sun 13 Dec (from 8pm), Sun 20 Dec (from 8pm), Sun 27 Dec · 2027 at £300 cash 2x1hr or £350 for three sets, same price Fri/Sat/Sun: Sat 12 Jun, Sat 2 Oct, Sat 27 Nov 2027 (from 8pm), plus Fridays and Sundays · own PA, no deposit · awaiting Rhianna · NOT locked · no money · Bookings notes the three 2027 Saturdays were also offered on the 5 Nov FU-20 (first yes wins) · Gmail-verified · door file 1710 26 Nov · folded Nat Board 17:5x 26 Nov · prior: replied-interested · Them Rhianna 13:51 GMT Thu 26 Nov 1a218202f097c9bb thread 1a218202f097c9bb from romfordconservativeclub@hotmail.com (Churchill House is this club: email + 01708 phone agree) · asks quote for Fri/Sat/Sun nights and any December dates · 2026 is closed so December cannot be offered · no Us reply yet · NOT locked · no money · Gmail-verified · msgIds backfilled Nat Board 15:5x 26 Nov after 16:00 audit fold omitted them"
   },
   {
     "id": "churchills-bar",
