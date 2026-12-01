@@ -81769,11 +81769,11 @@
     "postcode": "DA9 9FA",
     "website": "",
     "contactName": "Michelle Carroll",
-    "badge": "quoted",
+    "badge": "locked",
     "phone": "01322 384 400",
     "needPhone": false,
     "email": "michelle.carroll@stone-tc.gov.uk",
-    "replied": "yes — Us quote 08:56 GMT Tue 1 Dec: £200 cash full 2hrs 12–2pm or £150 cash 2x45min; awaiting Michelle",
+    "replied": "yes — Michelle 10:08 GMT Tue 1 Dec: book us in, timings later this week; Us confirm 10:39 GMT (Fri 11 Dec confirmed, fee still pending her pick)",
     "firstPitch": "",
     "addedAt": "2026-11-30T15:55:05.000Z",
     "followUps": "",
@@ -81808,11 +81808,38 @@
         "body": "Hi Michelle,\n\nGood news, Jake has freed up the day and would love to entertain at the Seniors of Stone Christmas Lunch on Friday 11 December at the Claire Tiltman Centre.\n\nHe'll bring festive favourites alongside the 50s and 60s classics everyone enjoyed on Friday. He uses his own PA and is fully self contained, so there's nothing you need to provide.\n\nThere are two ways he can do it, whichever fits best around the lunch service:\n\nThe full two hours from 12pm to 2pm, with a short pause while food is served: £200 cash.\nTwo 45 minute sets around the meal: £150 cash.\n\nJust let me know which you'd prefer and what time you'd like him to start, and I'll get it confirmed in the diary.\n\nKind regards,\nNatalie\nBookings for Jake Essex",
         "msgId": "1a230d1e2ca64938",
         "threadId": "1a22c71bc326d846"
+      },
+      {
+        "side": "them",
+        "label": "Them",
+        "at": "2026-12-01T10:08:13Z",
+        "from": "michelle.carroll@stone-tc.gov.uk",
+        "subject": "Re: Christmas Lunch 11th December",
+        "body": "Hi Natalie,\n\nThat's great news, thanks for confirming Jake's availability. Please go ahead and book us in and I will confirm set timings later this week.\n\nKind regards\nMichelle",
+        "msgId": "1a231139df9589e5",
+        "threadId": "1a22c71bc326d846"
+      },
+      {
+        "side": "us",
+        "label": "Us sent",
+        "at": "2026-12-01T10:39:17Z",
+        "from": "jakeessexenquiries@gmail.com",
+        "subject": "Re: Christmas Lunch 11th December",
+        "body": "Hi Michelle,\n\nThank you so much for booking Jake for the Seniors of Stone Christmas Lunch. Friday 11 December at the Claire Tiltman Centre is all confirmed and in the diary.\n\nNo problem at all on the timings. Just let me know later this week when you have them. Jake is really looking forward to it.\n\nKind regards,\nNatalie\nBookings for Jake Essex",
+        "msgId": "1a2312ffdd791873",
+        "threadId": "1a22c71bc326d846"
       }
     ],
     "hasThread": true,
     "lastContact": "2026-12-01",
-    "lastContactSrc": "us 1a230d1e2ca64938",
-    "statusNote": "quoted · Us quote SENT_OK 08:56 GMT Tue 1 Dec 1a230d1e2ca64938 thread 1a22c71bc326d846 to michelle.carroll@stone-tc.gov.uk · quote out, awaiting Michelle's pick of full 2hrs 12pm–2pm at £200 cash (short pause while food is served) or 2x45min around the meal at £150 cash, plus a start time · said Jake has freed up the day and would love to entertain at the Seniors of Stone Christmas Lunch Fri 11 Dec 2026 at the Claire Tiltman Centre; festive favourites + 50s/60s, own PA, fully self-contained · same day as Scaynes Hill lock £300 20:00–22:30, so a daytime set fits before · NOT locked · no money · FLAG: both fees are under £250, and a December 2026 date was offered at £200/£150 rather than Jake's last-minute £350 rule (lunchtime format, not 2x1hr evening) · Gmail-verified · door file 0900 1 Dec · folded Nat Board 09:0x 1 Dec · prior: replied-interested · Us holding reply SENT_OK 17:59 GMT Mon 30 Nov 1a22d9ce45818e51 thread 1a22c71bc326d846 to michelle.carroll@stone-tc.gov.uk · holding reply sent, no fee given, not confirmed · said Jake would love to be part of the lunch and is rearranging a work commitment to free the daytime Fri 11 Dec, will come back early this week (hopefully tomorrow) · still waiting on Jake's decision (the Scaynes Hill £300 evening the same day still applies) · NOT locked · no money · Gmail-verified · door file 1800 30 Nov · folded Nat Board 18:0x 30 Nov · prior: replied-interested · Them Michelle Carroll, Stone Town Council 12:32 GMT Mon 30 Nov 1a22c71bc326d846 thread 1a22c71bc326d846 from michelle.carroll@stone-tc.gov.uk · Seniors of Stone Christmas lunch Fri 11 Dec 2026 12:00–14:00 at the Claire Tiltman Centre, Gantry Place, Cotton Lane, Stone, Greenhithe DA9 9FA · thanks for Mayor's Afternoon Tea Fri 27 Nov; asks availability and cost; happy to fit timings/format around lunch service · this is the same lead Eija passed on 29 Nov (1a2289d25d6f465d on dartford-mayor-charity-tea; Eija had said 12:30–2pm) · the same day, Jake is locked at Scaynes Hill, £300, 20:00–22:30 · a lunchtime gig is a travel/timing call for Jake, not a diary overlap · waiting on Jake's decision · no Us reply has gone out · no fee quoted · NOT locked · no money · Gmail-verified · door file 155500 30 Nov · folded Nat Board 15:5x 30 Nov"
+    "lastContactSrc": "us 1a2312ffdd791873",
+    "statusNote": "LOCKED Fri 11 Dec 2026 · confirmed for the 11 Dec lunch, awaiting Michelle's pick of option and start time · Them 10:08 GMT 1a231139df9589e5: please go ahead and book us in, will confirm set timings later this week · Us confirm SENT_OK 10:39 GMT 1a2312ffdd791873: Friday 11 December at the Claire Tiltman Centre is all confirmed and in the diary · fee pending (not invented): £200 cash full 2hrs 12–2pm or £150 cash 2x45min · lockedFee unset, kept out of the money total · same day as the Scaynes Hill lock (evening, £300 20:00–22:30) · JEM: Jake set the 08:56 fees himself, £350 flag dropped · NOT in money until a fee is known · Gmail-verified · folded Nat Board 10:4x 1 Dec · prior: quoted · Us quote SENT_OK 08:56 GMT Tue 1 Dec 1a230d1e2ca64938 thread 1a22c71bc326d846 to michelle.carroll@stone-tc.gov.uk · quote out, awaiting Michelle's pick of full 2hrs 12pm–2pm at £200 cash (short pause while food is served) or 2x45min around the meal at £150 cash, plus a start time · said Jake has freed up the day and would love to entertain at the Seniors of Stone Christmas Lunch Fri 11 Dec 2026 at the Claire Tiltman Centre; festive favourites + 50s/60s, own PA, fully self-contained · same day as Scaynes Hill lock £300 20:00–22:30, so a daytime set fits before · NOT locked · no money · FLAG: both fees are under £250, and a December 2026 date was offered at £200/£150 rather than Jake's last-minute £350 rule (lunchtime format, not 2x1hr evening) · Gmail-verified · door file 0900 1 Dec · folded Nat Board 09:0x 1 Dec · prior: replied-interested · Us holding reply SENT_OK 17:59 GMT Mon 30 Nov 1a22d9ce45818e51 thread 1a22c71bc326d846 to michelle.carroll@stone-tc.gov.uk · holding reply sent, no fee given, not confirmed · said Jake would love to be part of the lunch and is rearranging a work commitment to free the daytime Fri 11 Dec, will come back early this week (hopefully tomorrow) · still waiting on Jake's decision (the Scaynes Hill £300 evening the same day still applies) · NOT locked · no money · Gmail-verified · door file 1800 30 Nov · folded Nat Board 18:0x 30 Nov · prior: replied-interested · Them Michelle Carroll, Stone Town Council 12:32 GMT Mon 30 Nov 1a22c71bc326d846 thread 1a22c71bc326d846 from michelle.carroll@stone-tc.gov.uk · Seniors of Stone Christmas lunch Fri 11 Dec 2026 12:00–14:00 at the Claire Tiltman Centre, Gantry Place, Cotton Lane, Stone, Greenhithe DA9 9FA · thanks for Mayor's Afternoon Tea Fri 27 Nov; asks availability and cost; happy to fit timings/format around lunch service · this is the same lead Eija passed on 29 Nov (1a2289d25d6f465d on dartford-mayor-charity-tea; Eija had said 12:30–2pm) · the same day, Jake is locked at Scaynes Hill, £300, 20:00–22:30 · a lunchtime gig is a travel/timing call for Jake, not a diary overlap · waiting on Jake's decision · no Us reply has gone out · no fee quoted · NOT locked · no money · Gmail-verified · door file 155500 30 Nov · folded Nat Board 15:5x 30 Nov",
+    "lockedDate": "2026-12-11",
+    "lockedNights": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "lockedFee": null,
+    "lockedNote": "OWN LOCK Fri 11 Dec 2026 · fee pending Michelle's pick (£200 cash full 2hrs 12pm–2pm, or £150 cash 2x45min around the meal) · start/set timings later this week · Them Michelle 10:08 GMT 1a231139df9589e5: please go ahead and book us in · Us confirm SENT_OK 10:39 GMT 1a2312ffdd791873: Friday 11 December at the Claire Tiltman Centre is all confirmed and in the diary · same day as Scaynes Hill lock £300 20:00–22:30 (evening) · not Choice · Gmail-verified"
   }
 ]
