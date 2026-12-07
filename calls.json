@@ -1,7 +1,7 @@
 {
  "version": 1,
- "title": "Nat call deck, Fri 4 Dec 2026",
- "listDate": "2026-12-04",
+ "title": "Nat call deck, Mon 7 Dec 2026",
+ "listDate": "2026-12-07",
  "source": "JEM refresh Thu 5 Nov 2026: only venues that never replied by email or went quiet 14+ days (no live email threads). Once-interested quiet first (clubs, warmest, most recent interest), then never-replied clubs (longest silence). Real phone required. Built by /workspace/deck-refresh/build_calls.py",
  "freeNights": [
   {
@@ -10,7 +10,7 @@
   },
   {
    "month": "2027",
-   "nights": "Saturdays: 20 Nov 2027 only (confirm Jake first; 6 Mar is booked for Royal Oak; 11 Sep is booked for Railway Tavern; 27 Mar, 5 Jun and 11 Dec are blocked, Sutton pencil dead; May, Jul and Aug fully booked). NOT FREE, Jake blocked Fri-Sun: 1-3 Jan, 9-11 Apr, 23-25 Apr, 25-27 Jun, 15-17 Oct, 5-7 Nov 2027."
+   "nights": "Saturdays: none free (20 Nov is now booked, 11 Sep Railway Tavern, 27 Mar, 5 Jun and 11 Dec blocked). Free nights, checked on both calendars 7 Dec: Fri 15 Jan, Fri 29 Jan, Sun 7 Feb, Fri 12 Feb, Sun 28 Feb, Sun 7 Mar. NOT FREE, Jake blocked Fri-Sun: 1-3 Jan, 9-11 Apr, 23-25 Apr, 25-27 Jun, 15-17 Oct, 5-7 Nov 2027."
   }
  ],
  "rules": [
