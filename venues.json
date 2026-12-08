@@ -81934,5 +81934,50 @@
     ],
     "lockedFee": null,
     "lockedNote": "OWN LOCK Fri 11 Dec 2026 · fee pending Michelle's pick (£200 cash full 2hrs 12pm–2pm, or £150 cash 2x45min around the meal) · start/set timings later this week · Them Michelle 10:08 GMT 1a231139df9589e5: please go ahead and book us in · Us confirm SENT_OK 10:39 GMT 1a2312ffdd791873: Friday 11 December at the Claire Tiltman Centre is all confirmed and in the diary · same day as Scaynes Hill lock £300 20:00–22:30 (evening) · not Choice · Gmail-verified"
+  },
+  {
+    "id": "enq-20261208-derek-roach-salt-quay-wedding",
+    "name": "Salt Quay Pub wedding reception (Derek Roach)",
+    "town": "Rotherhithe",
+    "postcode": "SE16 5QU",
+    "email": "Derek@identityprint.co.uk",
+    "contactName": "Derek Roach",
+    "phone": "+44 (0) 1892 837 989",
+    "website": "",
+    "badge": "quoted",
+    "addedAt": "2026-12-08T13:41:08Z",
+    "firstPitch": "",
+    "followUps": "",
+    "hasThread": true,
+    "needPhone": false,
+    "subject": "Gig enquiry, Jake Essex",
+    "lastContact": "2026-12-08",
+    "lastContactSrc": "us 1a2561189831403a",
+    "replied": "yes — Derek Roach 13:41 GMT Tue 8 Dec wedding enquiry; Us quote 14:31 GMT Tue 8 Dec (£700 for two one-hour sets)",
+    "statusNote": "quoted · enquiry · Them Derek Roach 13:41 GMT Tue 8 Dec 1a255e3118678a5a thread 1a255e3118678a5a from Derek@identityprint.co.uk (form contact email derek.roach@sky.com) · wedding reception / evening bash Sat 24 July 2027 7pm at Salt Quay Pub, Rotherhithe SE16 5QU · wants a 2-hour show · enjoyed Jake at the Blue Anchor Pub 06.12.2026 · asks costs · Us reply SENT_OK 14:31 GMT Tue 8 Dec 1a2561189831403a to Derek@identityprint.co.uk · Us reply states wedding rate £700 for two one-hour sets · not a lock · no lockedDate · no lockedFee · DATE CLASH: free-dates.md CURRENT 8 Dec 2026 ~06:50 GMT table lists Sat 24 Jul 2027 as OWN PROVISIONAL Postels / Kim £350 cash 20:30–23:45 lisidfksbb2hcrp0160v42udn8, do not offer · board Postels row cold-20261001-postels-club-stevenage-sg1 is locked and dates include 2027-07-24 · Gmail-verified · door file 1415 8 Dec (door said no reply sent; Gmail shows the 14:31 Us reply) · new row · folded Nat Board 14:5x 8 Dec",
+    "messages": [
+      {
+        "side": "them",
+        "label": "Them",
+        "at": "2026-12-08T13:41:08Z",
+        "from": "Derek Roach <Derek@identityprint.co.uk>",
+        "to": "jakeessexenquiries@gmail.com",
+        "subject": "Gig enquiry, Jake Essex",
+        "body": "Hi Jake,\n\n24 July 2027 7pm at Salt Quay Pub, Rotherhithe SE16 5QU.\n\nName: Derek Roach\nEmail / phone: derek.roach@sky.com\nShow: 2-hour show\n\nHi, we recently enjoyed your performance at the Blue Anchor Pub - 06.12.2026.\nWe are getting married on the above day and having a reception / evening bash at the above venue and would like to know your costs to attend and do a 2-hour set.\n\nKind Regards\nDerek\n\n\nDerek Roach\n\nPrint Consultant\n\nIdentity & Wayte Fine Binding\n\nUnit 30, Eldon Way\n\nPaddock Wood\n\nTonbridge, Kent TN12 6BE\n\n+44 (0) 1892 837 989",
+        "msgId": "1a255e3118678a5a",
+        "threadId": "1a255e3118678a5a"
+      },
+      {
+        "side": "us",
+        "label": "Us sent",
+        "at": "2026-12-08T14:31:59Z",
+        "from": "jakeessexenquiries@gmail.com",
+        "to": "Derek@identityprint.co.uk",
+        "subject": "Re: Gig enquiry, Jake Essex",
+        "body": "Hi Derek,\n\nThanks so much for getting in touch, and it's lovely to hear you enjoyed Jake's show at the Blue Anchor.\n\nI handle Jake's bookings, and he would love to play at your wedding on Saturday 24 July 2027 at Salt Quay Pub in Rotherhithe, starting at 7pm.\n\nFor wedding bookings, Jake's rate is £700 for two one-hour sets.\n\nIf that works for you, just let me know and I'll get it confirmed in the diary.\n\nKind regards,\nNatalie\nBookings for Jake Essex",
+        "msgId": "1a2561189831403a",
+        "threadId": "1a255e3118678a5a"
+      }
+    ]
   }
 ]
