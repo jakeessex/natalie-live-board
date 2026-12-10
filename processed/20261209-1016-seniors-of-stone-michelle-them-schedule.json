@@ -1,0 +1,37 @@
+{
+ "events": [
+  {
+   "event": "reply",
+   "type": "reply_thread",
+   "venue": {
+    "id": "enq-20261130-seniors-of-stone-xmas-lunch",
+    "name": "Seniors of Stone Christmas Lunch (Stone Town Council)",
+    "town": "Stone, Dartford (Claire Tiltman Centre)",
+    "email": "michelle.carroll@stone-tc.gov.uk",
+    "phone": "01322 384 400",
+    "contactName": "Michelle Carroll"
+   },
+   "status": "locked",
+   "msgId": "1a25a4dc063ce5e7",
+   "threadId": "1a22c71bc326d846",
+   "replied": "yes — Michelle Carroll booked us in 1 Dec 10:08 GMT; Them schedule Wed 9 Dec 10:16 GMT: Set 1 12:10 to 12:55, Set 2 1:15 to 1:50",
+   "statusNote": "Them Wed 9 Dec 2026 10:16:09Z msg 1a25a4dc063ce5e7 thread 1a22c71bc326d846 from michelle.carroll@stone-tc.gov.uk (Michelle Carroll): apologies for the delay; sends the running schedule for Fri 11 Dec 2026. Set 1 12:10 to 12:55 (performing whilst lunch is served), Set 2 1:15 to 1:50. Asks us to let her know if there are any questions. Two sets, close to the two 45 minute sets option (£150 cash), but she named no format or fee. Fee stays TBC on Jake's call (£150 or £200 cash). Status stays locked (booked 1 Dec). No Us reply sent; Jake said 'No, leave it' to the nudge on 5 Dec. MASTER row 1842. Folded Bookings 2pm refresh 9 Dec ~10:58 GMT.",
+   "messages": [
+    {
+     "side": "them",
+     "at": "2026-12-09T10:16:09Z",
+     "from": "michelle.carroll@stone-tc.gov.uk",
+     "to": "jakeessexenquiries@gmail.com",
+     "subject": "Re: Christmas Lunch 11th December",
+     "body": "Good morning Natalie,\n\nApologies for the delay.\n\nThe Seniors of Stone will be taking place on Friday between 12&2pm.\n\nWe are hoping to run the following schedule, please let me know if there are any questions.\n\n12:00pm Guests arrive and take their seats\n12:05pm Welcome from the Mayor\n12:10pm to 12:55pm Jake Essex - Christmas Set 1 (performing whilst lunch is served)\n12:15pm Main course served\n12:55pm to 1:15pm Dessert followed by tea and coffee\n1:15pm to 1:50pm Jake Essex - Christmas Set 2\n1:50pm to 2pm Visit from Father Christmas who will greet guests and hand out small gifts\n2pm Final address from the Mayor and event finish\n\nRegards\nMichelle",
+     "msgId": "1a25a4dc063ce5e7",
+     "threadId": "1a22c71bc326d846",
+     "gmailMsgId": "1a25a4dc063ce5e7",
+     "gmailThreadId": "1a22c71bc326d846"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-2pm-refresh-9dec-1058",
+ "ts": "2026-12-09T10:58:00Z"
+}

@@ -1,0 +1,36 @@
+{
+ "events": [
+  {
+   "event": "reply",
+   "type": "reply_thread",
+   "venue": {
+    "id": "cold-20261008-bourne-end-community-centre-bourne-end-sl8",
+    "name": "Bourne End Community Centre",
+    "town": "Bourne End SL8",
+    "email": "secretary@bebca.org.uk",
+    "contactName": "Diane Hall"
+   },
+   "status": "quoted",
+   "msgId": "1a25c3585ef162dd",
+   "threadId": "1a25c3585ef162dd",
+   "replied": "yes (Them 9 Dec 19:08 GMT)",
+   "statusNote": "Them Wed 9 Dec 2026 19:08:58Z msg 1a25c3585ef162dd thread 1a25c3585ef162dd from Diane Hall <secretary@bebca.org.uk> (cc Tracy Greenfield <tracyp20@aol.com>): would like to include Jake in next year's schedule, in the smaller bar venue (around 45/50) as part of their 'centreRock' series, usually Tuesday evenings; limit of £250 for these evenings; asks if a Tuesday would work. Jake (own words, 9 Dec 19:23–19:24 GMT): up for Tuesdays only from April 2027, accept £250. Us reply drafted on card for Jake, NOT sent. Status chased → quoted. When Diane names a date, check both calendars, then Jake confirms. MASTER csv index 1452. Folded Bookings 10 Dec ~07:55 GMT.",
+   "messages": [
+    {
+     "side": "them",
+     "at": "2026-12-09T19:08:58Z",
+     "from": "Diane Hall <secretary@bebca.org.uk>",
+     "to": "jakeessexenquiries@gmail.com",
+     "subject": "Re: Jake Essex for Bourne End Community Centre?",
+     "body": "Hi Natalie,\n\nYour message below was forwarded to me by our office a while ago. Sincere apologies for not having got back to you before now.\n\nWe have been looking at our schedule for next year, and we do feel it would be good if we could include Jake in it. We have two halls – a large one accommodating over 100 people and a smaller, more intimate bar venue accommodating around45/50. We feel that Jake would fit better in the latter venue as part of a series we do called ‘centreRock’. This usually takes place on a Tuesday evening – would that be possible for you? Also, given the fact that we keep our ticket prices to a minimum, we have a limit of £250 for these evenings. Given that it would be a Tuesday, would that work for you?\n\nI look forward to hearing from you.\n\nBest wishes,\n\nDiane Hall",
+     "msgId": "1a25c3585ef162dd",
+     "threadId": "1a25c3585ef162dd",
+     "gmailMsgId": "1a25c3585ef162dd",
+     "gmailThreadId": "1a25c3585ef162dd"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-10dec-0755",
+ "ts": "2026-12-10T07:55:00Z"
+}

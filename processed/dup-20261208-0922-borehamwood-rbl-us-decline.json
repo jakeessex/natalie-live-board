@@ -1,0 +1,36 @@
+{
+ "events": [
+  {
+   "event": "us_sent",
+   "type": "reply_thread",
+   "venue": {
+    "id": "pot-borehamwood-rbl-services-club-wd6-1tg",
+    "name": "Borehamwood RBL Services Club",
+    "town": "Borehamwood WD6 1TG",
+    "email": "borehamwoodrbl@yahoo.co.uk",
+    "contactName": "Dianne Hall",
+    "phone": "0208 386 2900",
+    "postcode": "WD6 1TG"
+   },
+   "status": "declined",
+   "msgId": "1a254f4bb3ee43d0",
+   "threadId": "1a158832080c9980",
+   "sentAt": "2026-12-08T09:20:54Z",
+   "statusNote": "Us decline SENT_OK 8 Dec 09:20:54Z (Jake pressed Send): declined committee £200 max for a new act, no counter-offer. Declined on price by us; closed unless Dianne comes back offering more. Remove from Call tab / 14 Dec call list. No further sends.",
+   "call": false,
+   "messages": [
+    {
+     "side": "us",
+     "at": "2026-12-08T09:20:54Z",
+     "from": "jakeessexenquiries@gmail.com",
+     "to": "borehamwoodrbl@yahoo.co.uk",
+     "subject": "Re: Jake Essex for Borehamwood RBL?",
+     "msgId": "1a254f4bb3ee43d0",
+     "threadId": "1a158832080c9980"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-fold-8dec-0922",
+ "ts": "2026-12-08T09:22:00Z"
+}

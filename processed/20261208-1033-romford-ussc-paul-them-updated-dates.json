@@ -1,0 +1,36 @@
+{
+ "events": [
+  {
+   "event": "reply",
+   "type": "reply_thread",
+   "venue": {
+    "id": "romford-united-services-and-social-club",
+    "name": "Romford United Services & Social Club",
+    "town": "Romford",
+    "email": "paulmccaughren@yahoo.co.uk",
+    "contactName": "Paul McCaughren",
+    "phone": "+447714460815",
+    "postcode": "RM7 7HB"
+   },
+   "status": "quoted — Paul asks an updated list of available 2027 dates; not a lock, not a decline",
+   "replied": "yes — Paul McCaughren 8 Dec 2026 10:33 GMT (asks updated 2027 dates)",
+   "statusNote": "Them Paul McCaughren Tue 8 Dec 2026 10:33:16Z msg 1a25536fd743ab7d thread 1a0ae0a9081197d9: asks an updated list of available dates in 2027 (if any). Same thread as Us 8 Oct 20:11 BST 2027 Saturdays list 1a11cedc2ee7fe84. Diary free-dates.md CURRENT 8 Dec ~06:50 GMT: FREE SAT 2027 still 0; do not resend the 8 Oct Saturday list. Haggle owns any reply, Gate:send JEM, both calendars first. MASTER row 642. Folded Bookings 2pm refresh 8 Dec ~10:55 GMT.",
+   "messages": [
+    {
+     "side": "them",
+     "at": "2026-12-08T10:33:16Z",
+     "from": "paulmccaughren@yahoo.co.uk",
+     "to": "jakeessexenquiries@gmail.com",
+     "subject": "Re: Jake Essex for Romford United Services & Social Club?",
+     "body": "Hi Natalie,\nCan you give me and updated list of available dates in 2027 (if any)\nThank you\nPaul",
+     "msgId": "1a25536fd743ab7d",
+     "threadId": "1a0ae0a9081197d9",
+     "gmailMsgId": "1a25536fd743ab7d",
+     "gmailThreadId": "1a0ae0a9081197d9"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-2pm-refresh-8dec-1055",
+ "ts": "2026-12-08T10:55:00Z"
+}

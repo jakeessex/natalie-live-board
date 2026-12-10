@@ -1,0 +1,38 @@
+{
+ "events": [
+  {
+   "event": "us_sent",
+   "type": "us_sent",
+   "venue": {
+    "id": "cold-20261008-bourne-end-community-centre-bourne-end-sl8",
+    "name": "Bourne End Community Centre",
+    "town": "Bourne End SL8",
+    "email": "secretary@bebca.org.uk",
+    "contactName": "Diane Hall"
+   },
+   "status": "quoted",
+   "fee": 250,
+   "feeSetBy": "jake",
+   "msgId": "1a25f0bc60b4e672",
+   "threadId": "1a25c3585ef162dd",
+   "statusNote": "Us reply SENT_OK Thu 10 Dec 2026 08:22:17Z msg 1a25f0bc60b4e672 thread 1a25c3585ef162dd to secretary@bebca.org.uk cc tracyp20@aol.com: accepts £250 (feeSetBy: jake) for a Tuesday centreRock night; Tuesdays from April 2027 only; offered Tue 13 Apr, 27 Apr, 11 May, 25 May, 8 Jun, 20 Jul 2027. No URL. Status quoted, awaiting Diane's pick; not locked until she picks and Jake says go. No more sends to Diane today. MASTER csv index 1452. Folded Bookings 10 Dec ~08:26 GMT.",
+   "messages": [
+    {
+     "side": "us",
+     "at": "2026-12-10T08:22:17Z",
+     "from": "jakeessexenquiries@gmail.com",
+     "to": "secretary@bebca.org.uk",
+     "cc": "tracyp20@aol.com",
+     "subject": "Re: Jake Essex for Bourne End Community Centre?",
+     "body": "Hi Diane,\n\nThanks so much for getting back to me, and no need to apologise at all.\n\ncentreRock sounds great and Jake would love to be part of it. The smaller bar will work really well, and he's just as at home in the big hall too, so whichever suits you best. A Tuesday evening is fine and we're happy with the £250.\n\nJake can do Tuesdays from April 2027 onwards. Here are some he currently has free:\n\nTuesday 13th April\nTuesday 27th April\nTuesday 11th May\nTuesday 25th May\nTuesday 8th June\nTuesday 20th July\n\nIf none of those work, just let me know which Tuesdays fit your series and I'll check them for you. Once you pick one I'll get it pencilled in.\n\nBest wishes,\n\nNatalie\nBookings for Jake Essex",
+     "msgId": "1a25f0bc60b4e672",
+     "threadId": "1a25c3585ef162dd",
+     "gmailMsgId": "1a25f0bc60b4e672",
+     "gmailThreadId": "1a25c3585ef162dd"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-10dec-0826",
+ "ts": "2026-12-10T08:26:00Z"
+}

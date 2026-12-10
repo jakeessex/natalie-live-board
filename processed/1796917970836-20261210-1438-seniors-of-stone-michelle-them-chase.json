@@ -1,0 +1,34 @@
+{
+ "events": [
+  {
+   "event": "reply",
+   "type": "reply_thread",
+   "venue": {
+    "id": "enq-20261130-seniors-of-stone-xmas-lunch",
+    "name": "Seniors of Stone Christmas Lunch (Stone Town Council)",
+    "town": "Stone, Dartford (Claire Tiltman Centre)",
+    "email": "michelle.carroll@stone-tc.gov.uk",
+    "phone": "01322 384 400",
+    "contactName": "Michelle Carroll"
+   },
+   "status": "locked",
+   "msgId": "1a2606457aee5044",
+   "threadId": "1a22c71bc326d846",
+   "statusNote": "Them chase Thu 10 Dec 2026 14:38:33Z msg 1a2606457aee5044: checking all still ok for tomorrow and Jake happy with set timings. No Us reply yet. Status stays locked. Folded enquiries tidy 10 Dec ~15:55 GMT.",
+   "messages": [
+    {
+     "side": "them",
+     "at": "2026-12-10T14:38:33Z",
+     "from": "michelle.carroll@stone-tc.gov.uk",
+     "to": "jakeessexenquiries@gmail.com",
+     "subject": "Fw: Christmas Lunch 11th December",
+     "body": "Hi Natalie,\n\nI'm just checking in that all is still ok for tomorrow and Jake is happy with the set timings?\n\nRegards\nMichelle",
+     "msgId": "1a2606457aee5044",
+     "threadId": "1a22c71bc326d846"
+    }
+   ]
+  }
+ ],
+ "source": "enquiries-tidy-10dec-1555",
+ "ts": "2026-12-10T15:52:00Z"
+}

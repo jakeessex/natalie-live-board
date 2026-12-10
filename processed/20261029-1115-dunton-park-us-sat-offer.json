@@ -1,0 +1,32 @@
+{
+ "events": [
+  {
+   "event": "reply",
+   "type": "reply_thread",
+   "venue": {
+    "id": "enq-20261028-dunton-park-club-dunton-essex",
+    "name": "Dunton Park",
+    "town": "Dunton, Essex",
+    "email": "m66mph@gmail.com"
+   },
+   "status": "quoted",
+   "replied": "yes — Mick Hilton 29 Oct 08:28 GMT",
+   "statusNote": "Fri 12 Feb cancelled by venue (Saturday only). Us 29 Oct 11:07 GMT offered Sat 2 Jan or Sat 10 Apr 2027, £350 3x45 cash. Awaiting Mick. NOT locked. Folded Bookings 29 Oct 11:15 GMT.",
+   "messages": [
+    {
+     "side": "us",
+     "at": "2026-10-29T11:07:33Z",
+     "from": "jakeessexenquiries@gmail.com",
+     "subject": "Re: Jake Essex for Dunton Park, Friday 12th February",
+     "body": "Hi Mick, No problem at all, thanks for letting me know. Jake's only Saturdays left in 2027 are Saturday 2nd January and Saturday 10th April, same £350 for three 45 minute sets, cash on the night. Just let me know which one suits and I'll get it in the diary. Best, Natalie Bookings for Jake Essex",
+     "msgId": "1a187580195f6a4d",
+     "threadId": "1a1825cf89da9948",
+     "gmailMsgId": "1a187580195f6a4d",
+     "gmailThreadId": "1a1825cf89da9948"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-research-refresh-29oct",
+ "ts": "2026-10-29T11:15:00Z"
+}

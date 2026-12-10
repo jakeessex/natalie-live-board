@@ -1,0 +1,36 @@
+{
+ "events": [
+  {
+   "event": "reply",
+   "type": "reply_thread",
+   "venue": {
+    "id": "pot-borehamwood-rbl-services-club-wd6-1tg",
+    "name": "Borehamwood RBL Services Club",
+    "town": "Borehamwood WD6 1TG",
+    "email": "borehamwoodrbl@yahoo.co.uk",
+    "contactName": "Dianne Hall",
+    "phone": "0208 386 2900",
+    "postcode": "WD6 1TG"
+   },
+   "status": "quoted-sitting — committee counter £200 max for a new act; our £250 cash 2x1hr Fri 2027 stands",
+   "replied": "yes — Dianne Hall 8 Dec 08:45 GMT (committee max £200 for a new act)",
+   "statusNote": "Them Dianne Hall Tue 8 Dec 2026 08:45:52Z msg 1a254d4ad57fe719 thread 1a158832080c9980: committee decided the maximum they could pay for a new act is £200; may increase a little with further bookings if members enjoy Jake; invites contact if of interest. Counter (same £200 as 13 Nov; we countered £250 cash). Not a decline, not a lock, no date named. Haggle owns any reply. MASTER row 1800. Folded Bookings board regen 8 Dec ~08:50 GMT.",
+   "messages": [
+    {
+     "side": "them",
+     "at": "2026-12-08T08:45:52Z",
+     "from": "borehamwoodrbl@yahoo.co.uk",
+     "to": "jakeessexenquiries@gmail.com",
+     "subject": "Re: Jake Essex for Borehamwood RBL?",
+     "body": "Hi Natalie\nUnfortunately, the committee decided that the maximum we could pay for a new act is £200, if this is agreeable and our members enjoy Jake's performance we may be able to increase a little more with further bookings throughout the year.\nI know that this may not acceptable but at the moment our hands are tied financially and as you know all clubs and pubs are really suffering.\nIf this is of any interest to Jake please do not hesitate to contact me again.\nMany thanks\nKind Regards\n\nDianne Hall\nCompany Club Secretary\nBorehamwood RBL\nTel: 0208 386 2900",
+     "msgId": "1a254d4ad57fe719",
+     "threadId": "1a158832080c9980",
+     "gmailMsgId": "1a254d4ad57fe719",
+     "gmailThreadId": "1a158832080c9980"
+    }
+   ]
+  }
+ ],
+ "source": "bookings-board-regen-8dec-0850",
+ "ts": "2026-12-08T08:50:00Z"
+}
