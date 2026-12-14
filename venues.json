@@ -82131,10 +82131,10 @@
     "hasThread": true,
     "needPhone": false,
     "subject": "Gig enquiry, Jake Essex",
-    "lastContact": "2026-12-08",
-    "lastContactSrc": "us 1a2561189831403a",
-    "replied": "yes — Derek Roach 13:41 GMT Tue 8 Dec wedding enquiry; Us quote 14:31 GMT Tue 8 Dec (£700 for two one-hour sets)",
-    "statusNote": "quoted · enquiry · Them Derek Roach 13:41 GMT Tue 8 Dec 1a255e3118678a5a thread 1a255e3118678a5a from Derek@identityprint.co.uk (form contact email derek.roach@sky.com) · wedding reception / evening bash Sat 24 July 2027 7pm at Salt Quay Pub, Rotherhithe SE16 5QU · wants a 2-hour show · enjoyed Jake at the Blue Anchor Pub 06.12.2026 · asks costs · Us reply SENT_OK 14:31 GMT Tue 8 Dec 1a2561189831403a to Derek@identityprint.co.uk · Us reply states wedding rate £700 for two one-hour sets · not a lock · no lockedDate · no lockedFee · DATE CLASH: free-dates.md CURRENT 8 Dec 2026 ~06:50 GMT table lists Sat 24 Jul 2027 as OWN PROVISIONAL Postels / Kim £350 cash 20:30–23:45 lisidfksbb2hcrp0160v42udn8, do not offer · board Postels row cold-20261001-postels-club-stevenage-sg1 is locked and dates include 2027-07-24 · Gmail-verified · door file 1415 8 Dec (door said no reply sent; Gmail shows the 14:31 Us reply) · new row · folded Nat Board 14:5x 8 Dec",
+    "lastContact": "2026-12-14",
+    "lastContactSrc": "them 1a273e901470eba6",
+    "replied": "yes — Derek 09:36 GMT Mon 14 Dec: will chat with his partner and get back early in the new year",
+    "statusNote": "quoted £700 · Them Derek Roach 09:36 GMT Mon 14 Dec 1a273e901470eba6 thread 1a255e3118678a5a from Derek@identityprint.co.uk: \"Sorry for the delay this landed in my Junk Box. I will have a chat with my better half and will get back to you early in the new year.\" · Derek talking to partner, back early new year; quoted £700 · not a lock · no money · no Us reply sent · DATE CLASH unchanged: Sat 24 Jul 2027 held by Postels / Kim · Gmail-verified · door file 0936 14 Dec · folded Nat Board 10:5x 14 Dec · prior: quoted · enquiry · Them Derek Roach 13:41 GMT Tue 8 Dec 1a255e3118678a5a thread 1a255e3118678a5a from Derek@identityprint.co.uk (form contact email derek.roach@sky.com) · wedding reception / evening bash Sat 24 July 2027 7pm at Salt Quay Pub, Rotherhithe SE16 5QU · wants a 2-hour show · enjoyed Jake at the Blue Anchor Pub 06.12.2026 · asks costs · Us reply SENT_OK 14:31 GMT Tue 8 Dec 1a2561189831403a to Derek@identityprint.co.uk · Us reply states wedding rate £700 for two one-hour sets · not a lock · no lockedDate · no lockedFee · DATE CLASH: free-dates.md CURRENT 8 Dec 2026 ~06:50 GMT table lists Sat 24 Jul 2027 as OWN PROVISIONAL Postels / Kim £350 cash 20:30–23:45 lisidfksbb2hcrp0160v42udn8, do not offer · board Postels row cold-20261001-postels-club-stevenage-sg1 is locked and dates include 2027-07-24 · Gmail-verified · door file 1415 8 Dec (door said no reply sent; Gmail shows the 14:31 Us reply) · new row · folded Nat Board 14:5x 8 Dec",
     "messages": [
       {
         "side": "them",
@@ -82156,6 +82156,17 @@
         "subject": "Re: Gig enquiry, Jake Essex",
         "body": "Hi Derek,\n\nThanks so much for getting in touch, and it's lovely to hear you enjoyed Jake's show at the Blue Anchor.\n\nI handle Jake's bookings, and he would love to play at your wedding on Saturday 24 July 2027 at Salt Quay Pub in Rotherhithe, starting at 7pm.\n\nFor wedding bookings, Jake's rate is £700 for two one-hour sets.\n\nIf that works for you, just let me know and I'll get it confirmed in the diary.\n\nKind regards,\nNatalie\nBookings for Jake Essex",
         "msgId": "1a2561189831403a",
+        "threadId": "1a255e3118678a5a"
+      },
+      {
+        "side": "them",
+        "label": "Inbox",
+        "at": "2026-12-14T09:36:13Z",
+        "from": "Derek Roach <Derek@identityprint.co.uk>",
+        "to": "jakeessexenquiries@gmail.com",
+        "subject": "RE: Gig enquiry, Jake Essex",
+        "body": "Hi Natalie\n\nSorry for the delay this landed in my Junk Box. I will have a chat with my better half and will get back to you early in the new year.\n\nHave a good Xmas\n\nRegards\nDerek",
+        "msgId": "1a273e901470eba6",
         "threadId": "1a255e3118678a5a"
       }
     ]
