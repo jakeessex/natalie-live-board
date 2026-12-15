@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:48:56.321Z",
+ "updatedAt": "2026-12-15T17:22:53.057Z",
  "source": "JAKE ESSEX GIGS @ CL (read only) + enquiries mirror gap fills + tools/choice-extras.json",
  "note": "Choice Live bookings. Not leads. Never part of the lead pipeline.",
  "gigs": [
@@ -245,6 +245,16 @@
    "source": "cl-calendar"
   },
   {
+   "date": "2027-01-29",
+   "venue": "Prince of Wales Cheam",
+   "postcode": "",
+   "fee": 225,
+   "npu": true,
+   "start": "19:00",
+   "finish": "22:30",
+   "source": "enquiries-mirror"
+  },
+  {
    "date": "2027-01-30",
    "venue": "Globe Town",
    "postcode": "E2 0RY",
@@ -273,6 +283,16 @@
    "start": "19:00",
    "finish": "23:30",
    "source": "cl-calendar"
+  },
+  {
+   "date": "2027-03-07",
+   "venue": "The Falconwood Club",
+   "postcode": "",
+   "fee": 180,
+   "npu": false,
+   "start": "14:00",
+   "finish": "18:00",
+   "source": "enquiries-mirror"
   },
   {
    "date": "2027-03-13",
@@ -343,6 +363,16 @@
    "start": "20:30",
    "finish": "23:30",
    "source": "cl-calendar"
+  },
+  {
+   "date": "2027-07-16",
+   "venue": "The Springhouse Club",
+   "postcode": "",
+   "fee": 230,
+   "npu": true,
+   "start": "20:00",
+   "finish": "23:30",
+   "source": "enquiries-mirror"
   },
   {
    "date": "2027-07-18",
@@ -477,33 +507,10 @@
  ],
  "pending": [
   {
-   "date": "2027-01-29",
-   "venue": "Prince of Wales, Cheam",
-   "postcode": "SM3 8QF",
-   "fee": 225,
-   "npu": true,
-   "note": "Pending acceptance on Choice link. Gross £225, commission £36, Choice invoices (NPU). Arrive 19:00."
-  },
-  {
-   "date": "2027-03-07",
-   "venue": "The Falconwood Club, Welling",
-   "postcode": "DA16 2SH",
-   "fee": 180,
-   "npu": false,
-   "note": "Pending acceptance on Choice link. £180 cash, commission £25.20. Arrive 14:00."
-  },
-  {
    "date": "2027-03-28",
    "venue": "Barking United Services Club",
    "fee": 200,
    "npu": false,
-   "note": "Pending acceptance on Choice link"
-  },
-  {
-   "date": "2027-07-16",
-   "venue": "The Springhouse Club",
-   "fee": 230,
-   "npu": true,
    "note": "Pending acceptance on Choice link"
   }
  ],
