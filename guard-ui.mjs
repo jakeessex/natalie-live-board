@@ -12,13 +12,13 @@ async function check() {
   const html = await readFile(indexPath, "utf8");
   const size = (await stat(indexPath)).size;
   const board = await readFile(boardPath, "utf8");
-  if (!html.includes("Board v43")) problems.push("index.html missing 'Board v43'");
+  if (!html.includes("Board v44")) problems.push("index.html missing 'Board v44'");
   if (size > 40000) problems.push(`index.html ${size} bytes — fat v15 embed, want ~9KB`);
   if (size < 2000) problems.push(`index.html ${size} bytes — empty/broken`);
   if (!html.includes('src="board.js')) problems.push("index.html must load board.js, not inline the app");
   if (!html.includes('id="venues-data"')) problems.push("index.html missing #venues-data");
   if ((html.match(/id="venues-data">\[.{200,}/s) || [])[0]) problems.push("index.html has venues embedded — use venues.json");
-  if (!board.includes('BOARD_VERSION = "v43"')) problems.push("board.js is not v43");
+  if (!board.includes('BOARD_VERSION = "v44"')) problems.push("board.js is not v44");
   if (!html.includes('src="calls.js')) problems.push("index.html must load calls.js (Calls tab)");
   try {
     const calls = JSON.parse(await readFile(path.join(ROOT, "calls.json"), "utf8"));
@@ -36,7 +36,7 @@ async function check() {
     console.error("See BOARD_UI_LOCK.md. Restore index.html + board.js from a v25 commit. Never write them from a data sync.");
     process.exit(1);
   }
-  console.log(`UI LOCK ok — index ${size} bytes, Board v43, board.js intact, calls.js + calls.json ok`);
+  console.log(`UI LOCK ok — index ${size} bytes, Board v44, board.js intact, calls.js + calls.json ok`);
 }
 
 await check();

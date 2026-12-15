@@ -37,3 +37,6 @@ Fails if:
 
 Live URL stays https://jakeessex.co.uk/natalie-live-board/
 Password stays `natbooksjake`.
+
+## v44 (15 Dec 2026)
+JEM hub redesign (Jake's explicit UI ask). Shell is `index.html` + `board.js` + `board.css`. New data file `choice.json` is Choice Live bookings only, kept apart from `venues.json` leads; rebuild with `node tools/build-choice.mjs`. Commit messages touching UI files must contain `UI:` or `Board v`.

@@ -1,0 +1,506 @@
+{
+ "updatedAt": "2026-12-15T15:30:29.521Z",
+ "source": "JAKE ESSEX GIGS @ CL (read only) + enquiries mirror gap fills + tools/choice-extras.json",
+ "note": "Choice Live bookings. Not leads. Never part of the lead pipeline.",
+ "gigs": [
+  {
+   "date": "2026-09-04",
+   "venue": "South West Ham Labour Club",
+   "postcode": "E13 8QD",
+   "fee": 225,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "Bellingham Ex Servicemans Club",
+   "postcode": "SE6 3DD",
+   "fee": 250,
+   "npu": true,
+   "start": "20:30",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "Pelly House Sports & Social",
+   "postcode": "IG9 5BY",
+   "fee": 230,
+   "npu": false,
+   "start": "14:00",
+   "finish": "17:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "Stone Street Club, Maidstone",
+   "postcode": "ME15 6JN",
+   "fee": 250,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "The Bricklayers Arms, Aylesford",
+   "postcode": "ME20 6SA",
+   "fee": 225,
+   "npu": false,
+   "start": "15:00",
+   "finish": "17:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "The Summerfield Tavern, Bromley",
+   "postcode": "SE120PS",
+   "fee": 250,
+   "npu": false,
+   "start": "20:00",
+   "finish": "22:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "Pagham Beach Club",
+   "postcode": "PO21 4SY",
+   "fee": 250,
+   "npu": false,
+   "start": "16:00",
+   "finish": "19:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "Ponders End WMC",
+   "postcode": "EN3 4LB",
+   "fee": 200,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "The Falconwood Club, Welling",
+   "postcode": "DA16 2SH",
+   "fee": 180,
+   "npu": false,
+   "start": "15:00",
+   "finish": "18:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "Barking United Services Club",
+   "postcode": "IG11 9SF",
+   "fee": 250,
+   "npu": false,
+   "start": "20:00",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "Corringham Social Club",
+   "postcode": "SS17 9AA",
+   "fee": 200,
+   "npu": false,
+   "start": "20:15",
+   "finish": "23:10",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "Glamis Hall Club",
+   "postcode": "E1 0AF",
+   "fee": 180,
+   "npu": false,
+   "start": "15:00",
+   "finish": "18:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "The Bricklayers Arms, Aylesford",
+   "postcode": "ME20 6SA",
+   "fee": 225,
+   "npu": false,
+   "start": "15:00",
+   "finish": "17:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "The Springhouse Club",
+   "postcode": "SS17 7QT",
+   "fee": 250,
+   "npu": true,
+   "start": "20:45",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-06",
+   "venue": "The Blue Anchor, Bermondsey",
+   "postcode": "SE16 3TS",
+   "fee": 200,
+   "npu": true,
+   "start": "17:00",
+   "finish": "20:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "Kings Park Residents Club",
+   "postcode": "SS8 8QW",
+   "fee": 250,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-13",
+   "venue": "Bellingham Ex Servicemans Club",
+   "postcode": "SE6 3DD",
+   "fee": 180,
+   "npu": true,
+   "start": "14:30",
+   "finish": "17:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-18",
+   "venue": "The Posh Boys Brewery Bar",
+   "postcode": "SS11 8BB",
+   "fee": 225,
+   "npu": false,
+   "start": "19:30",
+   "finish": "22:15",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Croydon And District Masonic Halls",
+   "postcode": "CR0 2UX",
+   "fee": 450,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-26",
+   "venue": "The George",
+   "postcode": "TN27 9NL",
+   "fee": 350,
+   "npu": false,
+   "start": "17:00",
+   "finish": "19:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2026-12-31",
+   "venue": "Hartley Country Club",
+   "postcode": "DA3 8BS",
+   "fee": 700,
+   "npu": false,
+   "start": "20:00",
+   "finish": "00:30",
+   "source": "cl-calendar",
+   "note": "Hartley NYE: CL says NPU, Jake says cash from Darren after 1 Jan"
+  },
+  {
+   "date": "2027-01-16",
+   "venue": "Hoo Village Institute",
+   "postcode": "ME3 9AA",
+   "fee": 250,
+   "npu": true,
+   "start": "20:00",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-01-23",
+   "venue": "Pagham Beach Club",
+   "postcode": "PO21 4SY",
+   "fee": 250,
+   "npu": false,
+   "start": "16:00",
+   "finish": "19:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-01-24",
+   "venue": "New Eltham Social Club, New Eltham",
+   "postcode": "SE9 2BD",
+   "fee": 200,
+   "npu": false,
+   "start": "17:00",
+   "finish": "19:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-01-30",
+   "venue": "Globe Town",
+   "postcode": "E2 0RY",
+   "fee": 250,
+   "npu": false,
+   "start": "20:00",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-02-21",
+   "venue": "Glamis Hall Club",
+   "postcode": "E1 0AF",
+   "fee": 200,
+   "npu": false,
+   "start": "15:00",
+   "finish": "18:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-03-05",
+   "venue": "The Crowning Angel, Romford",
+   "postcode": "RM1 1PA",
+   "fee": 350,
+   "npu": true,
+   "start": "19:00",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-03-13",
+   "venue": "West Beckenham Conservative Social Club",
+   "postcode": "BR3 4PX",
+   "fee": 275,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-03-20",
+   "venue": "Sidcup United Services Club, Sidcup",
+   "postcode": "DA14 6NE",
+   "fee": 250,
+   "npu": true,
+   "start": "20:00",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-05-09",
+   "venue": "Pagham Beach Club",
+   "postcode": "PO21 4SY",
+   "fee": 250,
+   "npu": false,
+   "start": "16:00",
+   "finish": "19:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-05-29",
+   "venue": "Dagenham RBL",
+   "postcode": "RM8 3JP",
+   "fee": 275,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-05-30",
+   "venue": "Park Avenue Holiday Village, Leysdowne",
+   "postcode": "ME12 4QP",
+   "fee": 250,
+   "npu": true,
+   "start": "21:00",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-06-25",
+   "venue": "Chadwell St Mary WMC",
+   "postcode": "RM16 4DH",
+   "fee": 200,
+   "npu": false,
+   "start": "20:00",
+   "finish": "22:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-07-10",
+   "venue": "Canvey Royal Britsh Legion",
+   "postcode": "SS8 9HB",
+   "fee": 250,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-07-18",
+   "venue": "Glamis Hall Club",
+   "postcode": "E1 0AF",
+   "fee": 200,
+   "npu": false,
+   "start": "15:00",
+   "finish": "18:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-07-23",
+   "venue": "The Barstable Club",
+   "postcode": "SS14 1PD",
+   "fee": 275,
+   "npu": false,
+   "start": "20:45",
+   "finish": "23:45",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-08-07",
+   "venue": "Stone Street Club, Maidstone",
+   "postcode": "ME15 6JN",
+   "fee": 250,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-08-14",
+   "venue": "Pagham Beach Club",
+   "postcode": "PO21 4SY",
+   "fee": 250,
+   "npu": false,
+   "start": "16:00",
+   "finish": "19:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-08-20",
+   "venue": "Loxford Club",
+   "postcode": "IG3 9AU",
+   "fee": 250,
+   "npu": true,
+   "start": "20:30",
+   "finish": "00:15",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-08-28",
+   "venue": "Stifford Clays Social Club",
+   "postcode": "RM16 2AP",
+   "fee": 250,
+   "npu": false,
+   "start": "20:15",
+   "finish": "23:10",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-08-29",
+   "venue": "South Ockendon Social Club",
+   "postcode": "",
+   "fee": 250,
+   "npu": false,
+   "start": "14:00",
+   "finish": "17:00",
+   "source": "enquiries-mirror"
+  },
+  {
+   "date": "2027-09-18",
+   "venue": "West Beckenham Conservative Social Club",
+   "postcode": "BR3 4PX",
+   "fee": 275,
+   "npu": false,
+   "start": "20:30",
+   "finish": "23:30",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-10-16",
+   "venue": "Sidcup United Services Club, Sidcup",
+   "postcode": "DA14 6NE",
+   "fee": 250,
+   "npu": true,
+   "start": "20:00",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-10-30",
+   "venue": "Globe Town",
+   "postcode": "E2 0RY",
+   "fee": 250,
+   "npu": false,
+   "start": "20:00",
+   "finish": "23:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-11-14",
+   "venue": "Pagham Beach Club",
+   "postcode": "PO21 4SY",
+   "fee": 250,
+   "npu": false,
+   "start": "16:00",
+   "finish": "19:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-11-20",
+   "venue": "Sandy Bay Residential Park",
+   "postcode": "SS8 0DB",
+   "fee": 275,
+   "npu": false,
+   "start": "19:00",
+   "finish": "22:00",
+   "source": "cl-calendar"
+  },
+  {
+   "date": "2027-11-21",
+   "venue": "Glamis Hall Club",
+   "postcode": "E1 0AF",
+   "fee": 200,
+   "npu": false,
+   "start": "15:00",
+   "finish": "18:00",
+   "source": "cl-calendar"
+  }
+ ],
+ "pending": [
+  {
+   "date": "2027-03-28",
+   "venue": "Barking United Services Club",
+   "fee": 200,
+   "npu": false,
+   "note": "Pending acceptance on Choice link"
+  },
+  {
+   "date": "2027-07-16",
+   "venue": "The Springhouse Club",
+   "fee": 230,
+   "npu": true,
+   "note": "Pending acceptance on Choice link"
+  }
+ ],
+ "favours": [
+  {
+   "date": "2026-12-20",
+   "venue": "The Ship (Tony Buckley Xmas show)",
+   "note": "Free favour"
+  },
+  {
+   "date": "2027-01-31",
+   "venue": "Kat Price showcase, The Jacks Centre, Latchingdon",
+   "note": "Unpaid showcase"
+  }
+ ]
+}

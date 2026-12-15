@@ -1,0 +1,46 @@
+{
+ "gigs": [],
+ "pending": [
+  {
+   "date": "2027-03-28",
+   "venue": "Barking United Services Club",
+   "fee": 200,
+   "npu": false,
+   "note": "Pending acceptance on Choice link"
+  },
+  {
+   "date": "2027-07-16",
+   "venue": "The Springhouse Club",
+   "fee": 230,
+   "npu": true,
+   "note": "Pending acceptance on Choice link"
+  }
+ ],
+ "favours": [
+  {
+   "date": "2026-12-20",
+   "venue": "The Ship (Tony Buckley Xmas show)",
+   "note": "Free favour"
+  },
+  {
+   "date": "2027-01-31",
+   "venue": "Kat Price showcase, The Jacks Centre, Latchingdon",
+   "note": "Unpaid showcase"
+  }
+ ],
+ "exclude": [
+  {
+   "date": "2026-10-30",
+   "note": "Bluehouse Farm is an own gig on the board; it is also on the CL calendar"
+  }
+ ],
+ "overrides": [
+  {
+   "date": "2026-12-31",
+   "set": {
+    "npu": false
+   },
+   "note": "Hartley NYE: CL says NPU, Jake says cash from Darren after 1 Jan"
+  }
+ ]
+}

@@ -96,8 +96,8 @@ var Board = (() => {
     telHref: () => telHref,
     webHref: () => webHref
   });
-  var BOARD_VERSION = "v43";
-  var BOARD_STAMP = "22 Sep 2026";
+  var BOARD_VERSION = "v44";
+  var BOARD_STAMP = "15 Dec 2026";
   var PASSWORD = "natbooksjake";
   var CASH_TARGET = 1e4;
   var PAID_KEY = "nat-paid-v1";
@@ -1622,8 +1622,8 @@ var NatNotes = (function(exports) {
   try{ reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){}
   function pal(){
     if(mode==="denied") return {fill:"#ff5a4e",head:"#ffe8e4",dim:"#7a2a24"};
-    if(mode==="granted"||mode==="egg") return {fill:"#5eead4",head:"#e7fffb",dim:"#0f6e66"};
-    return {fill:"#2ee6c8",head:"#e7fffb",dim:"#0f6e66"};
+    if(mode==="granted"||mode==="egg") return {fill:"#e8b84a",head:"#fff6df",dim:"#6a4d16"};
+    return {fill:"#c99a38",head:"#fff6df",dim:"#6a4d16"};
   }
   function resize(){
     var dpr=Math.min(window.devicePixelRatio||1,2);
@@ -1698,6 +1698,10 @@ var NatNotes = (function(exports) {
   var emailsOpen = false;
   var sheetOpen = false;
   var GIGS = [];
+  var CHOICE = { gigs: [], pending: [], favours: [], updatedAt: "" };
+  var panel = "";
+  var panelMode = "all";
+  var hubOpen = {};
   var UNDATED = [];
   var diaryOpen = false;
   var diaryPick = "";
@@ -1746,6 +1750,16 @@ var NatNotes = (function(exports) {
           paintCash();
           if ($("app").classList.contains("show") && !openId) render();
         }
+      })
+      .catch(function () {});
+  }
+
+  function loadChoice() {
+    fetch("choice.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("choice"); return r.json(); })
+      .then(function (d) {
+        CHOICE = { gigs: d.gigs || [], pending: d.pending || [], favours: d.favours || [], updatedAt: d.updatedAt || "" };
+        if ($("app").classList.contains("show") && !openId && !datesOpen && !diaryOpen) render();
       })
       .catch(function () {});
   }
@@ -1897,6 +1911,9 @@ var NatNotes = (function(exports) {
     cashOpen = false;
     render();
   };
+  window.natPanel = function (p) { panel = panel === p ? "" : p; render(); };
+  window.natMode = function (m) { panelMode = m || "all"; render(); };
+  window.natHub = function (k) { hubOpen[k] = !hubOpen[k]; render(); };
   window.natPaid = function (id) {
     var i, v = null;
     for (i = 0; i < VENUES.length; i++) if (VENUES[i].id === id) v = VENUES[i];
@@ -2874,9 +2891,9 @@ var NatNotes = (function(exports) {
   function moneyFigs(stats) {
     var goal = B.cashTarget(stats);
     var cells = [
-      ["Locked", stats.cash, stats.nights, ""],
-      ["Collected", stats.collected, stats.collectedNights, ""],
-      ["Total", stats.total, stats.totalNights, "is-total"]
+      ["Own unpaid", stats.cash, stats.nights, ""],
+      ["Own paid", stats.collected, stats.collectedNights, ""],
+      ["Own total", stats.total, stats.totalNights, "is-total"]
     ];
     var figs = '<span class="money-3">' + cells.map(function (c) {
       return '<span class="' + c[3] + '"><span class="hero-k">' + c[0] + "</span><b>" + B.gbp(c[1]) + "</b><i>" + nightLabel(c[2]) + "</i></span>";
@@ -2884,10 +2901,6 @@ var NatNotes = (function(exports) {
     var go = goal.smashed ? "£10k smashed" : B.gbp(goal.left) + " to go";
     return figs + '<span class="cash-goal"><span class="cash-bar" aria-hidden="true"><i style="width:' + goal.pct + '%"></i></span><span class="cash-goal-meta"><span>' + B.gbp(goal.cash) + " of £10k</span><span>" + go + "</span></span></span>";
   }
-  function cashHtml(stats) {
-    return '<button class="money-head" type="button" onclick="natCash()" aria-label="Locked, collected and total">' + moneyFigs(stats) + "</button>";
-  }
-
   function ringSvg(pct) {
     var r = 34, c = 2 * Math.PI * r;
     var dash = (Math.max(0, Math.min(100, pct)) / 100) * c;
@@ -2911,22 +2924,251 @@ var NatNotes = (function(exports) {
     return '<button type="button" class="act ' + tone + '" onclick="natFilter(\'' + nav + "')\"><span><b>" + label + "</b><i>" + hint + "</i></span><em>" + value + "</em><span class=\"chev\">›</span></button>";
   }
 
+  // ---------- JEM hub: the full book (own + Choice), kept apart from the lead pipeline ----------
+  var MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function isoOk(s) { return /^\d{4}-\d{2}-\d{2}$/.test(String(s || "")); }
+  function isoDate(s) { var p = s.split("-"); return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2])); }
+  function dayShort(s) { if (!isoOk(s)) return "Date TBC"; var d = isoDate(s); return DOW[d.getDay()] + " " + d.getDate() + " " + MON[d.getMonth()]; }
+  function monthOf(s) { if (!isoOk(s)) return "Date TBC"; var d = isoDate(s); return MONTHS_LONG[d.getMonth()] + " " + d.getFullYear(); }
+  function daysFromToday(s) { return Math.round((isoDate(s) - isoDate(todayIso())) / 864e5); }
+  function sumRows(rows) {
+    var out = { n: 0, fee: 0, npu: 0, npuN: 0 };
+    rows.forEach(function (r) { out.n += r.nights; out.fee += r.fee; if (r.npu) { out.npu += r.fee; out.npuN += r.nights; } });
+    return out;
+  }
+  function ownRows() {
+    var today = todayIso();
+    var rows = [];
+    (VENUES || []).forEach(function (v) {
+      if (!B.isLockedRecord(v)) return;
+      var src = String(v.source || v.bookedVia || "").toLowerCase();
+      if (src === "cl" || src === "choice" || src === "choice-live" || src === "choice live" || v.choiceLive === true) return;
+      var fee = Number(v.lockedFee || 0) || B.displayFee(v) || 0;
+      if (!fee) return;
+      var n = Number(v.lockedNights || 1) || 1;
+      var dates = (v.dates || []).filter(isoOk).slice().sort();
+      var lock = String(v.lockedDate || "").slice(0, 10);
+      if (!dates.length && isoOk(lock)) dates = [lock];
+      var paid = B.isGigPaid(v);
+      if (!dates.length) {
+        rows.push({ date: "", venue: v.name, town: v.town || "", fee: fee, nights: n, own: true, npu: false, played: false, paid: paid, id: v.id });
+        return;
+      }
+      var each = Math.round(fee / dates.length);
+      var left = fee;
+      dates.forEach(function (d, i) {
+        var f = i === dates.length - 1 ? left : each;
+        left -= f;
+        rows.push({ date: d, venue: v.name, town: v.town || "", fee: f, nights: 1, own: true, npu: false, played: d < today, paid: paid, id: v.id });
+      });
+    });
+    return rows;
+  }
+  function choiceRows() {
+    var today = todayIso();
+    return (CHOICE.gigs || []).filter(function (g) { return isoOk(g.date) && Number(g.fee) > 0; }).map(function (g) {
+      return { date: g.date, venue: g.venue, town: g.postcode || "", fee: Number(g.fee), nights: 1, own: false, npu: !!g.npu, played: g.date < today, paid: null, start: g.start || "", note: g.note || "" };
+    });
+  }
+  function byDate(a, b) { return a.date === b.date ? String(a.venue).localeCompare(String(b.venue)) : (a.date < b.date ? -1 : 1); }
+  function hubBook() {
+    var own = ownRows().sort(byDate);
+    var ch = choiceRows().sort(byDate);
+    var ownTo = own.filter(function (r) { return !r.played; });
+    var chTo = ch.filter(function (r) { return !r.played; });
+    var ownPlayed = own.filter(function (r) { return r.played; });
+    var chPlayed = ch.filter(function (r) { return r.played; });
+    return {
+      own: own, ch: ch, ownTo: ownTo, chTo: chTo, ownPlayed: ownPlayed, chPlayed: chPlayed,
+      sTo: { all: sumRows(ownTo.concat(chTo)), own: sumRows(ownTo), choice: sumRows(chTo) },
+      paidRows: ownPlayed.filter(function (r) { return r.paid; }),
+      unpaidRows: ownPlayed.filter(function (r) { return !r.paid; })
+    };
+  }
+  function chipHtml(r) {
+    var h = '<span class="bk-tag ' + (r.own ? "own" : "choice") + '">' + (r.own ? "OWN" : "CHOICE") + "</span>";
+    if (r.npu) h += '<span class="bk-tag npu" title="Choice pays you directly">NPU</span>';
+    return h;
+  }
+  function bookRow(r, extra) {
+    var tap = r.own && r.id;
+    var tag = tap ? "button" : "div";
+    var click = tap ? ' type="button" onclick="natOpen(\'' + esc(r.id) + '\')"' : "";
+    var sub = [];
+    if (r.town && !r.own) sub.push(r.town);
+    else if (r.town) sub.push(r.town);
+    if (r.start) sub.push(r.start);
+    return "<" + tag + ' class="bk' + (tap ? " tap" : "") + '"' + click + ">" +
+      '<span class="bk-d">' + esc(dayShort(r.date)) + "</span>" +
+      '<span class="bk-m"><b>' + esc(r.venue) + "</b><i>" + esc(sub.join(" · ")) + "</i></span>" +
+      '<span class="bk-r"><b>' + B.gbp(r.fee) + "</b><span>" + chipHtml(r) + (extra || "") + "</span></span></" + tag + ">";
+  }
+  function monthGroups(rows, fn) {
+    var html = "";
+    var cur = "";
+    var buckets = [];
+    rows.forEach(function (r) {
+      var m = monthOf(r.date);
+      if (m !== cur) { buckets.push({ m: m, rows: [] }); cur = m; }
+      buckets[buckets.length - 1].rows.push(r);
+    });
+    buckets.forEach(function (b) {
+      var s = sumRows(b.rows);
+      html += '<p class="bk-month"><span>' + esc(b.m) + "</span><em>" + s.n + " · " + B.gbp(s.fee) + "</em></p>" + b.rows.map(fn).join("");
+    });
+    return html;
+  }
+  function modeBar(book, which) {
+    function b(id, label, s) {
+      return '<button type="button" class="' + (panelMode === id ? "on" : "") + '" onclick="natMode(\'' + id + "')\"><span>" + label + "</span><b>" + B.gbp(s.fee) + "</b><i>" + s.n + " night" + (s.n === 1 ? "" : "s") + "</i></button>";
+    }
+    var a, o, c;
+    if (which === "tocome") { a = book.sTo.all; o = book.sTo.own; c = book.sTo.choice; }
+    else {
+      a = sumRows(book.paidRows.concat(book.unpaidRows, book.chPlayed));
+      o = sumRows(book.ownPlayed);
+      c = sumRows(book.chPlayed);
+    }
+    return '<div class="bk-mode">' + b("all", "All", a) + b("own", "Own", o) + b("choice", "Choice", c) + "</div>";
+  }
+  function toComePanel(book) {
+    var rows = panelMode === "own" ? book.ownTo : panelMode === "choice" ? book.chTo : book.ownTo.concat(book.chTo).sort(byDate);
+    var s = sumRows(rows);
+    var html = '<div class="bk-panel">' + modeBar(book, "tocome");
+    html += '<p class="bk-sum"><b>' + s.n + " nights · " + B.gbp(s.fee) + "</b><span>still to come" + (s.npu ? " · " + B.gbp(s.npu) + " paid direct by Choice (NPU)" : "") + "</span></p>";
+    html += rows.length ? monthGroups(rows, function (r) { return bookRow(r); }) : '<p class="empty">Nothing booked here.</p>';
+    if (panelMode !== "own" && (CHOICE.pending || []).length) {
+      html += '<p class="bk-month muted"><span>Pending on Choice, not counted</span><em>accept the link</em></p>';
+      html += CHOICE.pending.map(function (p) {
+        return bookRow({ date: p.date, venue: p.venue, town: "", fee: Number(p.fee), nights: 1, own: false, npu: !!p.npu, id: "" }, '<span class="bk-tag pend">PENDING</span>');
+      }).join("");
+    }
+    var uns = book.unpaidRows;
+    if (panelMode !== "choice" && uns.length) {
+      var us = sumRows(uns);
+      html += '<p class="bk-note">Not in the totals above: ' + us.n + " own gigs already played and not marked paid, " + B.gbp(us.fee) + ". See Collected.</p>";
+    }
+    if (panelMode !== "own" && (CHOICE.favours || []).length) html += '<p class="bk-note">Favours, not counted: ' + CHOICE.favours.map(function (f) { return esc(dayShort(f.date) + " " + String(f.venue).split(",")[0]); }).join(" · ") + ".</p>";
+    return html + "</div>";
+  }
+  function collectedPanel(book) {
+    var html = '<div class="bk-panel">' + modeBar(book, "collected");
+    var paid = sumRows(book.paidRows);
+    var uns = sumRows(book.unpaidRows);
+    var chp = sumRows(book.chPlayed);
+    if (panelMode !== "choice") {
+      html += '<div class="bk-grid"><div><span>Collected</span><b>' + B.gbp(paid.fee) + "</b><i>" + paid.n + " gig" + (paid.n === 1 ? "" : "s") + ' paid</i></div><div class="warn"><span>Played, not marked paid</span><b>' + B.gbp(uns.fee) + "</b><i>" + uns.n + " gig" + (uns.n === 1 ? "" : "s") + "</i></div></div>";
+      var list = book.ownPlayed.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+      html += list.length ? '<p class="bk-month"><span>Own gigs played</span><em>' + list.length + "</em></p>" + list.map(function (r) {
+        return bookRow(r, r.paid ? '<span class="bk-tag paid">PAID</span>' : '<span class="bk-tag unpaid">NOT MARKED</span>');
+      }).join("") : '<p class="empty">No own gigs played yet.</p>';
+    }
+    if (panelMode !== "own") {
+      var cl = book.chPlayed.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+      html += '<p class="bk-month"><span>Choice gigs played</span><em>' + cl.length + " · " + B.gbp(chp.fee) + "</em></p>";
+      html += '<p class="bk-note">Choice pays NPU gigs direct and venue cash is taken on the night. Payment is tracked by Choice, not on this board.</p>';
+      html += cl.map(function (r) { return bookRow(r, '<span class="bk-tag played">PLAYED</span>'); }).join("");
+    }
+    return html + "</div>";
+  }
+  function moneyStripHtml(compact) {
+    var book = hubBook();
+    var all = book.sTo.all;
+    var paid = sumRows(book.paidRows);
+    var uns = sumRows(book.unpaidRows);
+    var html = '<div class="money-strip' + (compact ? " compact" : "") + '">';
+    html += '<button type="button" class="tile gold' + (panel === "tocome" ? " open" : "") + '" onclick="natPanel(\'tocome\')" aria-expanded="' + (panel === "tocome") + '">' +
+      '<span class="tile-k">Total locked</span><b>' + B.gbp(all.fee) + "</b><i>" + all.n + " nights to come</i>" +
+      (compact ? "" : '<em>Own ' + B.gbp(book.sTo.own.fee) + " · Choice " + B.gbp(book.sTo.choice.fee) + "</em>") + '<span class="tile-caret">' + (panel === "tocome" ? "▲" : "▼") + "</span></button>";
+    html += '<button type="button" class="tile' + (panel === "collected" ? " open" : "") + '" onclick="natPanel(\'collected\')" aria-expanded="' + (panel === "collected") + '">' +
+      '<span class="tile-k">Collected</span><b>' + B.gbp(paid.fee) + "</b><i>" + paid.n + " gig" + (paid.n === 1 ? "" : "s") + " paid</i>" +
+      (compact ? "" : "<em>" + (uns.n ? B.gbp(uns.fee) + " played, not marked paid" : "All played gigs paid") + "</em>") + '<span class="tile-caret">' + (panel === "collected" ? "▲" : "▼") + "</span></button>";
+    html += "</div>";
+    if (panel === "tocome") html += toComePanel(book);
+    if (panel === "collected") html += collectedPanel(book);
+    return html;
+  }
+  function cashHtml() { return moneyStripHtml(true); }
+
+  function weekHtml() {
+    var book = hubBook();
+    var up = book.ownTo.concat(book.chTo).filter(function (r) { return isoOk(r.date); }).sort(byDate);
+    var week = up.filter(function (r) { return daysFromToday(r.date) <= 6; });
+    var rows = week.slice();
+    var more = false;
+    if (rows.length < 3) { up.forEach(function (r) { if (rows.length < 3 && rows.indexOf(r) === -1) { rows.push(r); more = true; } }); }
+    var html = '<section class="hub-card"><h2>Next gigs</h2>';
+    if (!rows.length) return html + '<p class="empty">Nothing booked ahead.</p></section>';
+    html += rows.map(function (r) {
+      var d = daysFromToday(r.date);
+      var when = d === 0 ? "Today" : d === 1 ? "Tomorrow" : d < 7 ? "In " + d + " days" : "In " + d + " days";
+      var sub = [when];
+      if (r.start) sub.push(r.start);
+      if (r.town) sub.push(r.town);
+      var tap = r.own && r.id;
+      var tag = tap ? "button" : "div";
+      return "<" + tag + ' class="gig' + (d <= 1 ? " soon" : "") + (tap ? " tap" : "") + '"' + (tap ? ' type="button" onclick="natOpen(\'' + esc(r.id) + '\')"' : "") + ">" +
+        '<span class="gig-d"><b>' + isoDate(r.date).getDate() + "</b><i>" + DOW[isoDate(r.date).getDay()] + "</i></span>" +
+        '<span class="gig-m"><b>' + esc(r.venue) + "</b><i>" + esc(sub.join(" · ")) + "</i></span>" +
+        '<span class="gig-r"><b>' + B.gbp(r.fee) + "</b><span>" + chipHtml(r) + "</span></span></" + tag + ">";
+    }).join("");
+    if (more && !week.length) html += '<p class="bk-note">Nothing in the next 7 days. These are the next ones.</p>';
+    return html + "</section>";
+  }
+  function needsHtml(pulse) {
+    var items = "";
+    function item(cls, n, label, sub, go) {
+      return '<button type="button" class="need ' + cls + '" onclick="' + go + '"><em>' + n + '</em><span><b>' + label + "</b><i>" + esc(sub) + '</i></span><span class="chev">›</span></button>';
+    }
+    var hot = pulse.hot || [];
+    if (pulse.closeNow) items += item("gold", pulse.closeNow, "Calls to make", hot.slice(0, 3).map(function (r) { return r.venue.name; }).join(" · ") || "Ring these, hottest first", "natFilter('call')");
+    (CHOICE.pending || []).forEach(function (p) {
+      items += item("choice", "!", "Accept on Choice: " + p.venue, dayShort(p.date) + " · " + B.gbp(Number(p.fee)) + (p.npu ? " · NPU" : " · cash"), "natPanel('tocome')");
+    });
+    if (!items) items = '<p class="empty">Nothing needs you right now.</p>';
+    return '<section class="hub-card"><h2>Needs you</h2>' + items + "</section>";
+  }
+  function mailStats() {
+    var emails = 0, book = 0;
+    for (var i = 0; i < VENUES.length; i++) {
+      var venue = VENUES[i];
+      var pot = venue.prospect || String(venue.badge || "").toLowerCase() === "prospect";
+      if (!pot) book++;
+      var msgs = venue.messages || [];
+      for (var j = 0; j < msgs.length; j++) if (msgs[j] && (msgs[j].side === "us" || msgs[j].side === "them")) emails++;
+    }
+    return { emails: emails, book: book };
+  }
+  function secHtml(key, title, meta, body) {
+    var on = !!hubOpen[key];
+    return '<section class="hub-sec' + (on ? " open" : "") + '"><button type="button" class="hub-sec-h" onclick="natHub(\'' + key + '\')" aria-expanded="' + on + '"><span>' + title + "</span><em>" + (meta || "") + '</em><i>' + (on ? "−" : "+") + "</i></button>" + (on ? '<div class="hub-sec-b">' + body + "</div>" : "") + "</section>";
+  }
   function dashHtml(pulse) {
-    return '<div class="dash">' +
-      '<button type="button" class="hero-cash" onclick="natCash()" aria-label="Locked, collected and total">' + moneyFigs(pulse) + "</button>" +
-      '<div id="nat-comms"></div>' +
-      '<p class="pep">' + esc(pulse.pep) + "</p>" +
-      '<div class="desk-acts">' +
-        act("Call now", pulse.closeNow, "Ring these. Hottest first.", "gold", "call") +
-        act("Follow-up due", pulse.followDue, "Silent long enough to chase.", "stale", "silent") +
-        act("Waiting on them", pulse.waiting, "They replied. Leave it.", "warn", "wait") +
-        act("Booked", pulse.booked, B.gbp(pulse.avgFee) + " average night. Don’t contact.", "call", "booked") +
-        act("Not interested", pulse.rejected, "Said no, or on file.", "", "no") +
-        act("Bounced", pulse.bounced, "Dead address.", "stale", "no") +
+    var goal = B.cashTarget({ total: pulse.total });
+    var pipeline = '<div class="desk-acts">' +
+      act("Follow-up due", pulse.followDue, "Silent long enough to chase. Chasing is paused.", "stale", "silent") +
+      act("Waiting on them", pulse.waiting, "They replied. Leave it.", "warn", "wait") +
+      act("Booked", pulse.booked, B.gbp(pulse.avgFee) + " average night. Don’t contact.", "call", "booked") +
+      act("Not interested", pulse.rejected, "Said no, or on file.", "", "no") +
+      act("Bounced", pulse.bounced, "Dead address.", "stale", "no") +
+      act("Potential venues", "›", "Closest first, with email.", "", "potential") +
       "</div>" +
-      '<p class="quiet">Sent today ' + pulse.sentToday + " · too soon " + pulse.tooSoon + " · chased " + pulse.followedStillSilent + " · reply " + pulse.replyRate + "% · in play " + B.gbp(pulse.pipelineValue) + "</p>" +
-      queueHtml("Tonight — call", pulse.hot, "Nothing to ring.") +
-      queueHtml("Tonight — follow-up", pulse.due, "No follow-ups due.") +
+      '<p class="quiet">Sent today ' + pulse.sentToday + " · too soon " + pulse.tooSoon + " · chased " + pulse.followedStillSilent + " · reply " + pulse.replyRate + "% · in play " + B.gbp(pulse.pipelineValue) + '</p>' +
+      '<button type="button" class="mailrow" onclick="natFilter(\'all\')"><b>' + mailStats().emails.toLocaleString("en-GB") + "</b> emails across " + mailStats().book + " venues<span>All ›</span></button>";
+    var queues = queueHtml("Tonight: call", pulse.hot, "Nothing to ring.") + queueHtml("Tonight: follow-up", pulse.due, "No follow-ups due.");
+    var money = '<div class="cash-goal"><span class="cash-bar" aria-hidden="true"><i style="width:' + goal.pct + '%"></i></span><span class="cash-goal-meta"><span>' + B.gbp(goal.cash) + " of £10k</span><span>" + (goal.smashed ? "£10k smashed" : B.gbp(goal.left) + " to go") + '</span></span></div>' +
+      '<p class="bk-note">Board own book (old count): ' + pulse.nights + " nights " + B.gbp(pulse.cash) + " unpaid incl. played, " + pulse.collectedNights + " nights " + B.gbp(pulse.collected) + " paid. The tiles above are the full book: own and Choice, still to come.</p>" +
+      '<button type="button" class="openbtn" onclick="natCash()">Open the dates map</button>';
+    return '<div class="dash hub">' +
+      moneyStripHtml(false) +
+      weekHtml() +
+      needsHtml(pulse) +
+      '<div id="nat-comms"></div>' +
+      secHtml("pipe", "Pipeline", pulse.waiting + " waiting · " + pulse.booked + " booked", pipeline) +
+      secHtml("queues", "Tonight’s queues", (pulse.hot.length + pulse.due.length) + " jobs", queues) +
+      secHtml("money", "Money detail", B.gbp(goal.cash) + " of £10k", money) +
     "</div>";
   }
 
@@ -3075,9 +3317,10 @@ var NatNotes = (function(exports) {
         "</div>";
     }
     var cards = home ? dashHtml(pulse) : (potHead + banner + listHtml(list));
-    $("cash-slot").innerHTML = home ? "" : cashHtml(stats);
-    $("pep").style.display = home ? "none" : "";
-    $("pep").textContent = pep;
+    $("cash-slot").innerHTML = home ? "" : cashHtml();
+    // Chasing is paused, so only the Call tab keeps its one-line nudge (without the follow-up count).
+    $("pep").style.display = (filter === "call" && !home) ? "" : "none";
+    $("pep").textContent = pep.replace(/\s*\d+ follow-ups? due\./, "").trim();
     $("filters").innerHTML = tabHtml;
     $("count").textContent = home ? "" : (list.length + " job" + (list.length === 1 ? "" : "s") + " · " + label + (filter === "call" && alarm ? " · quiet alarm" : ""));
     $("count").style.display = home ? "none" : "";
@@ -3204,6 +3447,7 @@ var NatNotes = (function(exports) {
 
   loadVenues();
   loadGigs();
+  loadChoice();
   NOTES = window.NatNotes.readLocal();
   window.NatNotes.pullRemote().then(function (res) {
     NOTES = res.store;
@@ -3221,6 +3465,7 @@ var NatNotes = (function(exports) {
   setInterval(function () {
     if (!$("app").classList.contains("show")) return;
     loadVenues();
+    loadChoice();
   }, 60000);
   $("go").onclick = unlock;
   $("pw").addEventListener("keydown", function (e) { if (e.key === "Enter") unlock(); });
