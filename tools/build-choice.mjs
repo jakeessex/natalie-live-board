@@ -77,7 +77,7 @@ const out = {
   source: "JAKE ESSEX GIGS @ CL (read only) + enquiries mirror gap fills + tools/choice-extras.json",
   note: "Choice Live bookings. Not leads. Never part of the lead pipeline.",
   gigs,
-  pending: extras.pending || [],
+  pending: (extras.pending || []).slice().sort((a, b) => (a.date < b.date ? -1 : 1)),
   favours: extras.favours || []
 };
 await writeFile(path.join(ROOT, "choice.json"), JSON.stringify(out, null, 1) + "\n");

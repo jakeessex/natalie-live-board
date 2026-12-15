@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:30:29.521Z",
+ "updatedAt": "2026-12-15T15:48:56.321Z",
  "source": "JAKE ESSEX GIGS @ CL (read only) + enquiries mirror gap fills + tools/choice-extras.json",
  "note": "Choice Live bookings. Not leads. Never part of the lead pipeline.",
  "gigs": [
@@ -476,6 +476,22 @@
   }
  ],
  "pending": [
+  {
+   "date": "2027-01-29",
+   "venue": "Prince of Wales, Cheam",
+   "postcode": "SM3 8QF",
+   "fee": 225,
+   "npu": true,
+   "note": "Pending acceptance on Choice link. Gross £225, commission £36, Choice invoices (NPU). Arrive 19:00."
+  },
+  {
+   "date": "2027-03-07",
+   "venue": "The Falconwood Club, Welling",
+   "postcode": "DA16 2SH",
+   "fee": 180,
+   "npu": false,
+   "note": "Pending acceptance on Choice link. £180 cash, commission £25.20. Arrive 14:00."
+  },
   {
    "date": "2027-03-28",
    "venue": "Barking United Services Club",
