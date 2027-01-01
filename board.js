@@ -1748,6 +1748,7 @@ var NatNotes = (function(exports) {
           var hud = document.getElementById("hud-count");
           if (hud) hud.textContent = data.length + " records · channel live";
           paintCash();
+          if (diaryOpen) renderDiary();
           if ($("app").classList.contains("show") && !openId) render();
         }
       })
@@ -1759,7 +1760,8 @@ var NatNotes = (function(exports) {
       .then(function (r) { if (!r.ok) throw new Error("choice"); return r.json(); })
       .then(function (d) {
         CHOICE = { gigs: d.gigs || [], pending: d.pending || [], favours: d.favours || [], updatedAt: d.updatedAt || "" };
-        if ($("app").classList.contains("show") && !openId && !datesOpen && !diaryOpen) render();
+        if (diaryOpen) renderDiary();
+        else if ($("app").classList.contains("show") && !openId && !datesOpen) render();
       })
       .catch(function () {});
   }
@@ -2142,11 +2144,57 @@ var NatNotes = (function(exports) {
     return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   }
 
-  function mergeDiary(gigs, venues) {
+  var DIARY_STOP = {
+    the:1, and:1, club:1, clubs:1, social:1, venue:1, events:1, community:1,
+    association:1, centre:1, center:1, hall:1, halls:1, royal:1, british:1,
+    britsh:1, legion:1, trades:1, labour:1, conservative:1, cons:1
+  };
+  function diaryTokens(name) {
+    return String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ")
+      .filter(function (t) { return t.length >= 3 && !DIARY_STOP[t]; });
+  }
+  function diaryTokenClose(a, b) {
+    if (a === b) return true;
+    if (a.length < 5 || b.length < 5) return false;
+    var i = 0;
+    while (i < a.length && i < b.length && a[i] === b[i]) i++;
+    return i >= 5 && i >= Math.min(a.length, b.length) - 3;
+  }
+  function diaryMatch(list, name) {
+    var normalized = String(name || "").toLowerCase().trim();
+    var tokens = diaryTokens(name);
+    var best = -1, bestScore = 0;
+    for (var i = 0; i < list.length; i++) {
+      var otherName = String(list[i].venue || "").toLowerCase().trim();
+      if (normalized && normalized === otherName) return i;
+      var other = diaryTokens(otherName);
+      var score = 0;
+      tokens.forEach(function (t) {
+        if (other.some(function (o) { return diaryTokenClose(t, o); })) score++;
+      });
+      if (score > bestScore) { best = i; bestScore = score; }
+    }
+    return best;
+  }
+
+  function mergeDiary(gigs, venues, choice) {
     var by = {};
+    function day(date) {
+      if (!by[date]) by[date] = [];
+      return by[date];
+    }
+    function removeHolds(list) {
+      for (var i = list.length - 1; i >= 0; i--) {
+        if (list[i].status === "held" && !list[i].venue) list.splice(i, 1);
+      }
+    }
+    function goodTime(t) {
+      return t && t !== "00:00" && t !== "00:01" && t !== "00:02" ? t : "";
+    }
     (gigs || []).forEach(function (g) {
       if (!g || !g.date) return;
-      by[g.date] = {
+      var list = day(g.date);
+      var item = {
         date: g.date,
         venue: g.venue || "",
         town: g.town || "",
@@ -2157,26 +2205,94 @@ var NatNotes = (function(exports) {
         source: g.source || "cl",
         note: g.note || ""
       };
+      if (item.status === "booked") removeHolds(list);
+      else if (!item.venue && list.length) return;
+      var idx = item.venue ? diaryMatch(list, item.venue) : -1;
+      if (idx >= 0) list[idx] = item;
+      else list.push(item);
     });
+
+    var usedVenues = {};
     (venues || []).forEach(function (v) {
-      var date = String(v.lockedDate || "").slice(0, 10);
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return;
-      var prev = by[date] || {};
-      var start = prev.start && prev.start !== "00:00" && prev.start !== "00:01" ? prev.start : "";
-      var finish = prev.finish && prev.finish !== "00:02" && prev.finish !== "00:00" ? prev.finish : "";
-      by[date] = {
-        date: date,
-        venue: v.name,
-        town: v.town || prev.town || "",
-        postcode: prev.postcode || "",
-        start: start,
-        finish: finish,
-        status: "booked",
-        source: "board",
-        note: prev.note || ""
-      };
+      if (!v) return;
+      var lock = String(v.lockedDate || "").slice(0, 10);
+      var dates = [];
+      if (/^\d{4}-\d{2}-\d{2}$/.test(lock)) dates.push(lock);
+      if (B.isLockedRecord(v)) {
+        (Array.isArray(v.dates) ? v.dates : []).forEach(function (d) {
+          if (typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d) && dates.indexOf(d) < 0) dates.push(d);
+        });
+      }
+      dates.forEach(function (date) {
+        var list = day(date);
+        if (!usedVenues[date]) usedVenues[date] = [];
+        var candidates = list.filter(function (g) { return usedVenues[date].indexOf(g) < 0; });
+        var idx = diaryMatch(candidates, v.name);
+        var prev = idx >= 0 ? candidates[idx] : null;
+        // Preserve existing details for additional dates of a multi-date booking.
+        if (prev && date !== lock) {
+          usedVenues[date].push(prev);
+          return;
+        }
+        removeHolds(list);
+        var item = {
+          date: date,
+          venue: v.name,
+          town: v.town || (prev && prev.town) || "",
+          postcode: (prev && prev.postcode) || "",
+          start: prev ? goodTime(prev.start) : "",
+          finish: prev ? goodTime(prev.finish) : "",
+          status: "booked",
+          source: "board",
+          note: (prev && prev.note) || ""
+        };
+        if (prev) list[list.indexOf(prev)] = item;
+        else list.push(item);
+        usedVenues[date].push(item);
+      });
     });
-    return Object.keys(by).sort().map(function (k) { return by[k]; });
+
+    var choiceUsed = {};
+    (choice || []).forEach(function (c) {
+      if (!c || !/^\d{4}-\d{2}-\d{2}$/.test(String(c.date || "")) || !(Number(c.fee) > 0)) return;
+      var list = day(c.date);
+      removeHolds(list);
+      if (!choiceUsed[c.date]) choiceUsed[c.date] = [];
+      var candidates = list.filter(function (g) { return choiceUsed[c.date].indexOf(g) < 0; });
+      var idx = diaryMatch(candidates, c.venue);
+      if (idx >= 0) {
+        var prev = candidates[idx];
+        if (!prev.town && c.postcode && !prev.postcode) prev.postcode = c.postcode;
+        if (!prev.start) prev.start = c.start || "";
+        if (!prev.finish) prev.finish = c.finish || "";
+        if (prev.status === "held") prev.status = "booked";
+        choiceUsed[c.date].push(prev);
+      } else {
+        var item = {
+          date: c.date,
+          venue: c.venue || "",
+          town: "",
+          postcode: c.postcode || "",
+          start: c.start || "",
+          finish: c.finish || "",
+          status: "booked",
+          source: "cl",
+          note: c.note || "Choice Live"
+        };
+        list.push(item);
+        choiceUsed[c.date].push(item);
+      }
+    });
+
+    var out = [];
+    Object.keys(by).sort().forEach(function (k) {
+      var list = by[k];
+      if (list.length > 1 && list.every(function (g) { return !!g.start; })) {
+        list.sort(function (a, b) { return String(a.start).localeCompare(String(b.start)); });
+      }
+      out.push.apply(out, list);
+    });
+    return out;
   }
 
   function fmtGigDay(date) {
@@ -2208,14 +2324,17 @@ var NatNotes = (function(exports) {
       return;
     }
     el.className = "show";
-    var gigs = mergeDiary(GIGS, VENUES);
+    var gigs = mergeDiary(GIGS, VENUES, CHOICE.gigs);
     var y = diaryYear, m = diaryMonth;
     var first = new Date(y, m, 1);
     var pad = (first.getDay() + 6) % 7;
     var nDays = new Date(y, m + 1, 0).getDate();
     var today = todayIso();
     var by = {};
-    gigs.forEach(function (g) { by[g.date] = g; });
+    gigs.forEach(function (g) {
+      if (!by[g.date]) by[g.date] = [];
+      by[g.date].push(g);
+    });
     var prefix = y + "-" + String(m + 1).padStart(2, "0");
     var monthList = gigs.filter(function (g) { return g.date.slice(0, 7) === prefix; });
     var title = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m] + " " + y;
@@ -2226,20 +2345,21 @@ var NatNotes = (function(exports) {
       date = prefix + "-" + String(d).padStart(2, "0");
       g = by[date];
       cls = "cal-day";
-      if (g && g.status === "held") cls += " held";
+      if (g && g.every(function (row) { return row.status === "held"; })) cls += " held";
       else if (g) cls += " booked";
       if (date === today) cls += " today";
       if (date < today) cls += " past";
       if (diaryPick === date) cls += " pick";
-      cells += '<button type="button" class="' + cls + '" onclick="natDiaryPick(\'' + date + "')\">" + d + (g ? '<i class="cal-dot"></i>' : "") + "</button>";
+      cells += '<button type="button" class="' + cls + '" onclick="natDiaryPick(\'' + date + "')\">" + d + (g ? g.map(function () { return '<i class="cal-dot"></i>'; }).join("") : "") + "</button>";
     }
     var pick = diaryPick && by[diaryPick];
     var check = "";
     if (diaryPick) {
-      if (pick && pick.status === "held") {
-        check = '<div class="diary-check held"><span>' + esc(fmtGigDay(diaryPick)) + "</span><b>HELD</b><p>" + esc(gigLine(pick)) + "</p></div>";
-      } else if (pick) {
-        check = '<div class="diary-check taken"><span>' + esc(fmtGigDay(diaryPick)) + "</span><b>TAKEN</b><p>" + esc(gigLine(pick)) + "</p></div>";
+      if (pick && pick.length) {
+        check = pick.map(function (row) {
+          var held = row.status === "held";
+          return '<div class="diary-check ' + (held ? "held" : "taken") + '"><span>' + esc(fmtGigDay(diaryPick)) + "</span><b>" + (held ? "HELD" : "TAKEN") + "</b><p>" + esc(gigLine(row)) + "</p></div>";
+        }).join("");
       } else {
         check = '<div class="diary-check free"><span>' + esc(fmtGigDay(diaryPick)) + "</span><b>FREE</b><p>Jake is free. You can offer this date.</p></div>";
       }
