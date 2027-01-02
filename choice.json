@@ -208,11 +208,11 @@
    "venue": "Hartley Country Club",
    "postcode": "DA3 8BS",
    "fee": 700,
-   "npu": false,
+   "npu": true,
    "start": "20:00",
    "finish": "00:30",
    "source": "cl-calendar",
-   "note": "Hartley NYE: CL says NPU, Jake says cash from Darren after 1 Jan"
+   "note": "Hartley NYE: received £588 by bank transfer from Choice Live on 1 Jan 2027 (£700 fee less £112 advance commission); replaces cash from Darren"
   },
   {
    "date": "2027-01-16",

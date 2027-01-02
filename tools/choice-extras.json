@@ -59,9 +59,9 @@
   {
    "date": "2026-12-31",
    "set": {
-    "npu": false
+    "npu": true
    },
-   "note": "Hartley NYE: CL says NPU, Jake says cash from Darren after 1 Jan"
+   "note": "Hartley NYE: received £588 by bank transfer from Choice Live on 1 Jan 2027 (£700 fee less £112 advance commission); replaces cash from Darren"
   }
  ]
 }
